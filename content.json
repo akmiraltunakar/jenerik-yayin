@@ -529,7 +529,7 @@
       "attrs": {
         "tarih": false,
         "komedi": false,
-        "yeni": false
+        "yeni": true
       }
     },
     {
@@ -628,7 +628,7 @@
       "attrs": {
         "tarih": false,
         "komedi": false,
-        "yeni": false
+        "yeni": true
       }
     },
     {
@@ -664,7 +664,7 @@
       "attrs": {
         "tarih": true,
         "komedi": false,
-        "yeni": false
+        "yeni": true
       }
     },
     {
@@ -698,7 +698,7 @@
       "id": "oyle-bir-gecer-zaman-ki",
       "title": "Öyle Bir Geçer Zaman Ki",
       "attrs": {
-        "tarih": true,
+        "tarih": false,
         "komedi": false,
         "yeni": false
       }
@@ -709,7 +709,7 @@
       "attrs": {
         "tarih": false,
         "komedi": true,
-        "yeni": false
+        "yeni": true
       }
     },
     {
@@ -880,7 +880,7 @@
       "attrs": {
         "tarih": false,
         "komedi": true,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -889,14 +889,14 @@
       "attrs": {
         "tarih": false,
         "komedi": true,
-        "yeni": true
+        "yeni": false
       }
     },
     {
       "id": "vizontele",
       "title": "Vizontele",
       "attrs": {
-        "tarih": true,
+        "tarih": false,
         "komedi": true,
         "yeni": false
       }
@@ -907,7 +907,7 @@
       "attrs": {
         "tarih": false,
         "komedi": true,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -943,7 +943,7 @@
       "attrs": {
         "tarih": false,
         "komedi": false,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -952,7 +952,7 @@
       "attrs": {
         "tarih": false,
         "komedi": true,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -961,7 +961,7 @@
       "attrs": {
         "tarih": false,
         "komedi": true,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -970,14 +970,14 @@
       "attrs": {
         "tarih": false,
         "komedi": true,
-        "yeni": true
+        "yeni": false
       }
     },
     {
       "id": "ayla",
       "title": "Ayla",
       "attrs": {
-        "tarih": true,
+        "tarih": false,
         "komedi": false,
         "yeni": true
       }
@@ -988,7 +988,7 @@
       "attrs": {
         "tarih": false,
         "komedi": false,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -997,7 +997,7 @@
       "attrs": {
         "tarih": false,
         "komedi": false,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -1015,7 +1015,7 @@
       "attrs": {
         "tarih": false,
         "komedi": true,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -1024,7 +1024,7 @@
       "attrs": {
         "tarih": false,
         "komedi": true,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -1132,7 +1132,7 @@
       "attrs": {
         "tarih": true,
         "komedi": true,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -1141,16 +1141,16 @@
       "attrs": {
         "tarih": false,
         "komedi": true,
-        "yeni": true
+        "yeni": false
       }
     },
     {
       "id": "hukumet-kadin",
       "title": "Hükümet Kadın",
       "attrs": {
-        "tarih": true,
+        "tarih": false,
         "komedi": true,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -1159,7 +1159,7 @@
       "attrs": {
         "tarih": false,
         "komedi": true,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -1168,14 +1168,14 @@
       "attrs": {
         "tarih": false,
         "komedi": true,
-        "yeni": true
+        "yeni": false
       }
     },
     {
       "id": "tatar-ramazan",
       "title": "Tatar Ramazan",
       "attrs": {
-        "tarih": true,
+        "tarih": false,
         "komedi": false,
         "yeni": false
       }
@@ -1240,7 +1240,7 @@
       "attrs": {
         "tarih": false,
         "komedi": false,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -1249,7 +1249,7 @@
       "attrs": {
         "tarih": false,
         "komedi": false,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -1258,7 +1258,7 @@
       "attrs": {
         "tarih": false,
         "komedi": false,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -1274,9 +1274,9 @@
       "id": "seksenler",
       "title": "Seksenler",
       "attrs": {
-        "tarih": true,
+        "tarih": false,
         "komedi": true,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -1303,7 +1303,7 @@
       "attrs": {
         "tarih": false,
         "komedi": true,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -1312,16 +1312,16 @@
       "attrs": {
         "tarih": false,
         "komedi": false,
-        "yeni": true
+        "yeni": false
       }
     },
     {
       "id": "kelebegin-ruyasi",
       "title": "Kelebeğin Rüyası",
       "attrs": {
-        "tarih": true,
+        "tarih": false,
         "komedi": false,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -1330,7 +1330,7 @@
       "attrs": {
         "tarih": false,
         "komedi": true,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -1357,7 +1357,7 @@
       "attrs": {
         "tarih": false,
         "komedi": false,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -1366,7 +1366,7 @@
       "attrs": {
         "tarih": false,
         "komedi": false,
-        "yeni": true
+        "yeni": false
       }
     },
     {
@@ -1400,7 +1400,7 @@
       "id": "kulup",
       "title": "Kulüp",
       "attrs": {
-        "tarih": true,
+        "tarih": false,
         "komedi": false,
         "yeni": true
       }
@@ -1445,7 +1445,7 @@
       "id": "propaganda",
       "title": "Propaganda",
       "attrs": {
-        "tarih": true,
+        "tarih": false,
         "komedi": true,
         "yeni": false
       }
@@ -1490,7 +1490,7 @@
       "id": "cemberimde-gul-oya",
       "title": "Çemberimde Gül Oya",
       "attrs": {
-        "tarih": true,
+        "tarih": false,
         "komedi": false,
         "yeni": false
       }
@@ -1640,7 +1640,7 @@
         "Tuncel Kurtiz",
         "Selma",
         "Racon",
-        "Dayı"
+        "Yeraltı"
       ]
     },
     {
@@ -1929,7 +1929,7 @@
         "Dövme",
         "Sena",
         "Gitar",
-        "Koçovalı"
+        "Ailesinin"
       ]
     },
     {
@@ -1979,9 +1979,9 @@
       "taboo": [
         "Nefes",
         "Ulaş Tuna Astepe",
-        "Deli Tahir",
         "Yiğit",
-        "Karadeniz"
+        "Karadeniz",
+        "Gözü"
       ]
     },
     {
@@ -2033,7 +2033,7 @@
         "Kanuni",
         "Saray",
         "Entrika",
-        "Sultan"
+        "Doğduğu"
       ]
     },
     {
@@ -2343,10 +2343,10 @@
       },
       "taboo": [
         "Hülya Darcan",
-        "Ana",
         "Kayı",
         "Oba",
-        "Süleyman Şah"
+        "Süleyman Şah",
+        "Obasının"
       ]
     },
     {
@@ -2449,8 +2449,8 @@
         "Pelin Karahan",
         "Rüstem Paşa",
         "Güneş ve Ay",
-        "Sultan",
-        "Hürrem"
+        "Hürrem",
+        "Padişahın"
       ]
     },
     {
@@ -2502,7 +2502,7 @@
         "İbrahim",
         "Aşk",
         "Keman",
-        "Sultan"
+        "Saray"
       ]
     },
     {
@@ -2528,7 +2528,7 @@
         "Harem",
         "Hürrem",
         "Kahve",
-        "Ağa"
+        "Haremin"
       ]
     },
     {
@@ -2919,11 +2919,11 @@
         "cete": false
       },
       "taboo": [
-        "Can Yaman",
         "Fotoğrafçı",
         "Kral Kaya",
         "Doğa",
-        "Sanem"
+        "Sanem",
+        "Gezgin"
       ]
     },
     {
@@ -3187,7 +3187,7 @@
         "Salıncak",
         "Miran",
         "Konağın Kızı",
-        "Şadoğlu"
+        "Ailesinden"
       ]
     },
     {
@@ -3396,8 +3396,8 @@
         "Özge Törer",
         "Şeyh Edebali",
         "Osman",
-        "Hatun",
-        "Ahi"
+        "Ahi",
+        "Bilge"
       ]
     },
     {
@@ -3450,7 +3450,7 @@
         "Zulüm",
         "Nefes",
         "Kötü",
-        "Sayar"
+        "Saplantılı"
       ]
     },
     {
@@ -3476,7 +3476,7 @@
         "Emniyet",
         "Müdür",
         "Ekip",
-        "Rıza Soylu"
+        "Ekibine"
       ]
     },
     {
@@ -4225,7 +4225,7 @@
         "Sır Katibi",
         "Sadakat",
         "Hünkarım",
-        "Paşa"
+        "Padişahın"
       ]
     },
     {
@@ -4252,7 +4252,7 @@
         "Damat",
         "İhanet",
         "İngiliz",
-        "Paşa"
+        "Saray"
       ]
     },
     {
@@ -4359,8 +4359,8 @@
         "Özgür Ozan",
         "Suat",
         "Metin Tekin",
-        "Çoban Ailesi",
-        "Zeliş"
+        "Zeliş",
+        "Ekibin"
       ]
     },
     {
@@ -5169,8 +5169,8 @@
         "Haluk Bilginer",
         "Alzheimer",
         "Kedi",
-        "Beyoğlu",
-        "Cinayet"
+        "Cinayet",
+        "Yalnız"
       ]
     },
     {
@@ -5446,8 +5446,8 @@
         "Baykal Saran",
         "Uyuşturucu",
         "Tütün",
-        "Ağa",
-        "Konsey"
+        "Konsey",
+        "Yeraltı"
       ]
     },
     {
@@ -5500,8 +5500,8 @@
         "Perihan Savaş",
         "Anne",
         "İdris",
-        "Koçovalı",
-        "Mahalle"
+        "Mahalle",
+        "Mahallenin"
       ]
     },
     {
@@ -5606,10 +5606,10 @@
       "check": "Kaynak: tr.wikipedia Çukur karakterleri listesi",
       "taboo": [
         "Damla Sönmez",
-        "Yücel Kent",
         "Yamaç",
         "İlaç",
-        "Aşk"
+        "Aşk",
+        "Yaralı"
       ]
     },
     {
@@ -5633,10 +5633,10 @@
       "check": "Kaynak: tr.wikipedia Çukur karakterleri listesi",
       "taboo": [
         "Nejat İşler",
-        "Erdenet",
         "Cengiz",
         "Koleksiyon",
-        "Düşman"
+        "Düşman",
+        "Rakip"
       ]
     },
     {
@@ -5690,7 +5690,7 @@
         "Balta",
         "Ertuğrul",
         "Aykız",
-        "Alp"
+        "Savaşta"
       ]
     },
     {
@@ -5849,10 +5849,10 @@
       "check": "Kaynak: en.wikipedia List of Diriliş: Ertuğrul characters",
       "taboo": [
         "Cavit Çetin Güner",
-        "Alp",
         "Banu Çiçek",
         "Ertuğrul",
-        "Şehit"
+        "Şehit",
+        "Kayı"
       ]
     },
     {
@@ -5933,7 +5933,7 @@
         "Umur Bey",
         "Orhan",
         "Osman",
-        "Hatun"
+        "Ömer"
       ]
     },
     {
@@ -5986,8 +5986,8 @@
         "Burak Çelik",
         "Kongar",
         "Moğol",
-        "Alp",
-        "Osman"
+        "Osman",
+        "Beyni"
       ]
     },
     {
@@ -6064,11 +6064,11 @@
       ],
       "check": "Kaynak: en.wikipedia List of Kuruluş: Osman characters",
       "taboo": [
-        "Emre Bey",
         "Şehzade",
         "Bursa",
         "Osman",
-        "Malhun"
+        "Malhun",
+        "Karacahisar"
       ]
     },
     {
@@ -6119,10 +6119,10 @@
       "check": "Kaynak: tr.wikipedia Muhteşem Yüzyıl: Kösem",
       "taboo": [
         "Beren Saat",
-        "Valide Sultan",
         "Naibe",
         "Ahmed",
-        "Murad"
+        "Murad",
+        "Asıl"
       ]
     },
     {
@@ -6254,10 +6254,10 @@
       "check": "Kaynak: tr.wikipedia Muhteşem Yüzyıl: Kösem + tarihsel bilgi",
       "taboo": [
         "Tugay Mercan",
-        "Deli İbrahim",
         "Samur",
         "Havuz",
-        "Padişah"
+        "Padişah",
+        "Şehzadeliğinde"
       ]
     },
     {
@@ -6284,7 +6284,7 @@
         "Sinan Tuzcu",
         "Abi",
         "Reis",
-        "Kaleli"
+        "Karadenizli"
       ]
     },
     {
@@ -6311,7 +6311,7 @@
         "Ne Diyisun",
         "Mustafa",
         "Yenge",
-        "Oy Asiye"
+        "Kaçan"
       ]
     },
     {
@@ -6335,10 +6335,10 @@
       "check": "Tarihsel bilgi (Hafsa Sultan). Dizideki rolü genel bilgiden, kontrol et",
       "taboo": [
         "Nebahat Çehre",
-        "Valide Sultan",
         "Süleyman",
         "Harem",
-        "Hürrem"
+        "Hürrem",
+        "Haremin"
       ]
     },
     {
@@ -6416,10 +6416,10 @@
       "check": "Tarihsel bilgi (II. Selim)",
       "taboo": [
         "Engin Öztürk",
-        "Sarı Selim",
         "Nurbanu",
         "Taht",
-        "Şarap"
+        "Şarap",
+        "Kardeşleri"
       ]
     },
     {
@@ -6551,10 +6551,10 @@
       "check": "Kaynak: tr.wikipedia Çocuklar Duymasın",
       "taboo": [
         "Ferdi Akarnur",
-        "Müsteşar",
         "Meltem",
         "Patron",
-        "Şirket"
+        "Şirket",
+        "Torunlarına"
       ]
     },
     {
@@ -6851,7 +6851,7 @@
         "Zengin",
         "Leyla",
         "Kardeş",
-        "Sezin"
+        "Lüks"
       ]
     },
     {
@@ -6929,10 +6929,10 @@
       "check": "Kaynak: en.wikipedia Karadayı",
       "taboo": [
         "Çetin Tekindor",
-        "Nazif Baba",
         "İdam",
         "Mahir",
-        "Kundura"
+        "Kundura",
+        "Ayakkabı"
       ]
     },
     {
@@ -6983,10 +6983,10 @@
       "check": "Kaynak: en.wikipedia Karadayı",
       "taboo": [
         "Erkan Avcı",
-        "Barut Necdet",
         "Ayten",
         "Kabadayı",
-        "Mahir"
+        "Mahir",
+        "Gazinonun"
       ]
     },
     {
@@ -7337,7 +7337,7 @@
         "Ağa",
         "Konak",
         "Azize",
-        "Şadoğlu"
+        "Midyat"
       ]
     },
     {
@@ -7416,9 +7416,9 @@
       "taboo": [
         "Filiz Ahmet",
         "İbrahim",
-        "Kalfa",
         "Bebek",
-        "Harem"
+        "Harem",
+        "Haremde"
       ]
     },
     {
@@ -7604,10 +7604,10 @@
       "check": "Kaynak: en.wikipedia Sıla (TV series)",
       "taboo": [
         "Mehmet Akif Alakurt",
-        "Ağa",
         "Sıla",
         "Mardin",
-        "Aşiret"
+        "Aşiret",
+        "Aşiretin"
       ]
     },
     {
@@ -8174,7 +8174,7 @@
         "Kaçakçı",
         "Polat",
         "Helikopter",
-        "Dayı"
+        "Kardeşini"
       ]
     },
     {
@@ -9697,8 +9697,8 @@
         "Güllü Erhan",
         "Süleyman Çakır",
         "Kahvehane",
-        "Dayı",
-        "Tespih"
+        "Tespih",
+        "Eski"
       ]
     },
     {
@@ -9799,10 +9799,10 @@
       ],
       "taboo": [
         "Tarık Ünlüoğlu",
-        "Testere",
         "Cinayet",
         "Laz Ziya",
-        "Konsey"
+        "Konsey",
+        "Yeraltı"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -10165,10 +10165,10 @@
       ],
       "taboo": [
         "Sarp Akkaya",
-        "Tevfik",
         "Ali",
         "Ezel",
-        "Şebnem"
+        "Şebnem",
+        "Sert"
       ]
     },
     {
@@ -10216,11 +10216,11 @@
         "Eski mesleğinden ötürü kasap lakaplı, heybeti ve babacan tavırlarıyla durakta saygı gören taksicidir."
       ],
       "taboo": [
-        "Kelle Arif",
         "Taksici",
         "Durak",
         "Kavga",
-        "Osman Ağa"
+        "Osman Ağa",
+        "Eski"
       ]
     },
     {
@@ -10502,7 +10502,14 @@
         "Neva'nın ağabeyidir; Ilgaz ile rekabet eder.",
         "Mehmet Yılmaz Ak canlandırdı."
       ],
-      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
+      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
+      "taboo": [
+        "Başsavcı",
+        "Neva",
+        "Ilgaz",
+        "Kalem",
+        "Adliye"
+      ]
     },
     {
       "id": "c_yargi_yekta",
@@ -10522,7 +10529,14 @@
         "Engin'in babasıdır; kendi adını taşıyan bir hukuk bürosu kurmuştur.",
         "Uğur Polat canlandırdı."
       ],
-      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
+      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
+      "taboo": [
+        "Avukat",
+        "Tilmen",
+        "Sahte Diploma",
+        "Engin",
+        "Laçin"
+      ]
     },
     {
       "id": "c_kserbeti_alev",
@@ -10542,7 +10556,14 @@
         "Sönmez'in kızı, Kıvılcım'ın kız kardeşidir; Abdullah'la ilişki yaşar.",
         "Müjde Uzman canlandırdı."
       ],
-      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
+      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
+      "taboo": [
+        "Abdullah",
+        "Kıvılcım",
+        "Organizasyon",
+        "Sönmez",
+        "Bebek"
+      ]
     },
     {
       "id": "c_prens_kral_thun",
@@ -10562,7 +10583,14 @@
         "Kraliçe Sion'un eşi, Thenio'nun babasıdır.",
         "Hüseyin Avni Danyal canlandırdı; yalnızca ilk iki bölümde göründü."
       ],
-      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
+      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
+      "taboo": [
+        "Bongomya",
+        "Hükümdar",
+        "Thenio",
+        "Sion",
+        "Suikast"
+      ]
     },
     {
       "id": "c_prens_hasharia",
@@ -10582,7 +10610,14 @@
         "Sion'un kızıdır; gerçek babası Kalesh'tir.",
         "Derya Pınar Ak canlandırdı."
       ],
-      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
+      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
+      "taboo": [
+        "Bongomya",
+        "Prenses",
+        "Kalesh",
+        "Sion",
+        "Düğün"
+      ]
     },
     {
       "id": "c_bahar_rengin",
@@ -10602,7 +10637,14 @@
         "Parla'nın annesi, Timur'un sevgilisidir.",
         "Ecem Özkaya canlandırdı."
       ],
-      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
+      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
+      "taboo": [
+        "Profesör",
+        "Timur",
+        "Parla",
+        "Hastane",
+        "Cerrah"
+      ]
     },
     {
       "id": "c_arkasokaklar_suat",
@@ -10622,7 +10664,14 @@
         "Hüsnü'nün eşi, Tekin ile Zeliş'in annesidir.",
         "Figen Evren canlandırdı."
       ],
-      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
+      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
+      "taboo": [
+        "Hüsnü",
+        "Çoban",
+        "Tekin",
+        "Zeliş",
+        "Ev Hanımı"
+      ]
     },
     {
       "id": "c_arkasokaklar_engin",
@@ -10642,7 +10691,14 @@
         "Eşi Başak, oğlu Mehmet'tir; Rıza'nın ekibindedir.",
         "İlker İnanoğlu canlandırdı."
       ],
-      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
+      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
+      "taboo": [
+        "Başkomiser",
+        "Rıza Baba",
+        "Başak",
+        "Ekip",
+        "Emniyet"
+      ]
     },
     {
       "id": "c_kv_bulut",
@@ -10662,7 +10718,14 @@
         "Patronu Davut Tataroğlu'dur; İhtiyarlar Heyeti'nin adamı olduğu ortaya çıkar.",
         "Hüseyin Avni Danyal canlandırdı."
       ],
-      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
+      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
+      "taboo": [
+        "Tataroğlu",
+        "İhtiyarlar",
+        "Holding",
+        "Koruma",
+        "Polat"
+      ]
     },
     {
       "id": "hikmet-derenoglu",
@@ -10743,7 +10806,14 @@
         "Volkan'ın eşi, Tahsin'in gelini olur.",
         "Evrim Akın canlandırdı; üçüncü sezonun sonunda diziden ayrıldı."
       ],
-      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
+      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
+      "taboo": [
+        "Volkan",
+        "Tahsin",
+        "Dergi",
+        "Trabzon",
+        "Evrim Akın"
+      ]
     },
     {
       "id": "c_ezel_bade",
@@ -10769,7 +10839,14 @@
         "Eşi Hasna, kızı Feyza'dır; sağ kolu Arif'tir.",
         "Erkan Avcı canlandırdı."
       ],
-      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
+      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
+      "taboo": [
+        "Tarikat",
+        "Feyza",
+        "Cüneyd",
+        "Efendi",
+        "Dergâh"
+      ]
     },
     {
       "id": "c_kgoncalar_hasna",
@@ -10789,7 +10866,14 @@
         "Sadi Hüdayi'nin eşi, Feyza'nın annesidir; kardeşi Müyesser'dir.",
         "Selen Öztürk canlandırdı."
       ],
-      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
+      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
+      "taboo": [
+        "Tarikat",
+        "Feyza",
+        "Müyesser",
+        "Hanım Anne",
+        "Dergâh"
+      ]
     },
     {
       "id": "c_yali_abidin",
@@ -10815,7 +10899,14 @@
         "Ferit'in eski sevgilisi, Zerrin'in kızı, Şehmuz'un yeğenidir.",
         "Buçe Buse Kahraman canlandırdı; bir dönem Kaya ile birlikte olur."
       ],
-      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
+      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
+      "taboo": [
+        "Ferit",
+        "Zerrin",
+        "Şehmuz",
+        "Yalı",
+        "Hamile"
+      ]
     },
     {
       "id": "c_inci_nusret",
@@ -10835,7 +10926,14 @@
         "Hatice'nin ağabeyidir.",
         "Rıza Kocaoğlu canlandırdı; hapisten çıkışıyla hikâyeye girer."
       ],
-      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
+      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
+      "taboo": [
+        "Hatice",
+        "Hapis",
+        "Ağabey",
+        "Hizmetçi",
+        "Azem"
+      ]
     },
     {
       "id": "c_kv_tilki_andrei",
@@ -10855,7 +10953,14 @@
         "Polat Alemdar'ın adamlarından Sadık, Adnan ve Erdoğan'ı öldürür.",
         "Orhan Edip Ertürk canlandırdı; sonunda Polat tarafından vurulur."
       ],
-      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
+      "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
+      "taboo": [
+        "Rus",
+        "Ajan",
+        "Nina",
+        "Polat",
+        "İstihbarat"
+      ]
     },
     {
       "id": "maraz-ali",
@@ -10903,10 +11008,10 @@
       },
       "taboo": [
         "Adana",
-        "Komiser",
         "Polis",
         "Maraz Ali",
-        "Oktay Kaynarca"
+        "Oktay Kaynarca",
+        "Kökenli"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -11132,7 +11237,7 @@
         "Poyraz",
         "Bahri Baba",
         "Burçin Terzioğlu",
-        "Umman"
+        "Kardiyolog"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -11355,9 +11460,9 @@
       "taboo": [
         "Ne çektin be",
         "Binnur Kaya",
-        "Teyze",
         "Acıma",
-        "Replik"
+        "Replik",
+        "Konuştuğu"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -11461,11 +11566,11 @@
         "cete": false
       },
       "taboo": [
-        "Kerem Bürsin",
         "Kolej",
         "Zeynep",
         "Kırmızı Ceket",
-        "Okul"
+        "Okul",
+        "Sahibinin"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -11608,7 +11713,7 @@
         "Metin",
         "Suat",
         "Tiyatro",
-        "Çoban"
+        "Konservatuvarda"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -11634,8 +11739,8 @@
         "Bongomya",
         "Kral",
         "Prens",
-        "Kraliçe",
-        "Saray"
+        "Saray",
+        "Hükümdarının"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -11980,10 +12085,10 @@
       },
       "taboo": [
         "Komiser",
-        "Peker Açıkalın",
         "Cazibe",
         "Denetim",
-        "Apartman"
+        "Apartman",
+        "Psikopat"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -12389,11 +12494,11 @@
         "cete": false
       },
       "taboo": [
-        "Hallederiz",
         "Levent Ülgen",
         "Damat",
         "Kudret",
-        "Uyanık"
+        "Uyanık",
+        "Giriştiği"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -12643,7 +12748,7 @@
         "İt Oğlu İt",
         "Uyuşturucu",
         "Zehir",
-        "Kömürcü"
+        "İşinde"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -12666,11 +12771,11 @@
         "cete": true
       },
       "taboo": [
-        "Çakır",
         "Laz Ziya",
         "Meral",
         "Pusat",
-        "Mafya"
+        "Mafya",
+        "Trabzonlu"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -12994,8 +13099,8 @@
         "Nihal",
         "Adnan",
         "Behlül",
-        "Ziyagil",
-        "Okul"
+        "Okul",
+        "Zengin"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -13138,9 +13243,9 @@
       "taboo": [
         "Binnur Kaya",
         "Adana",
-        "Hala",
         "Tahsin",
-        "Replik"
+        "Replik",
+        "İstanbul"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -13307,9 +13412,9 @@
       "taboo": [
         "Cemile",
         "Erkan Petekkaya",
-        "Kaptan",
         "Caroline",
-        "Osman"
+        "Osman",
+        "Kalp"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -13471,7 +13576,7 @@
         "Balıkçı",
         "Zeynep",
         "Karadeniz",
-        "Reis"
+        "Dışı"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -13621,8 +13726,8 @@
         "Cevahir",
         "Kuddusi",
         "Anne",
-        "Kirişçi",
-        "Mürsel"
+        "Mürsel",
+        "Ailenin"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -13703,7 +13808,7 @@
         "Deniz",
         "Antakya",
         "Mimar",
-        "Kocabaş"
+        "Ailesinin"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -13816,8 +13921,8 @@
         "Ali",
         "Metin",
         "Feyyza",
-        "Anne",
-        "Terlik"
+        "Terlik",
+        "Kendini"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -14079,8 +14184,8 @@
         "Afet",
         "Kardeş",
         "Çizgi Film",
-        "Kerem",
-        "Sarı"
+        "Sarı",
+        "Öğretmen"
       ]
     },
     {
@@ -14106,8 +14211,8 @@
         "Sert",
         "Kavga",
         "Delikanlı",
-        "Ayşe",
-        "Lise"
+        "Lise",
+        "Erkeksi"
       ]
     },
     {
@@ -14132,9 +14237,9 @@
       "taboo": [
         "Tırnak",
         "Bakım",
-        "Yeliz",
         "Gökçe Bahadır",
-        "Lise"
+        "Lise",
+        "Derslerde"
       ]
     },
     {
@@ -14157,11 +14262,11 @@
       },
       "check": "Hayat Bilgisi öğrencisi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Ali",
         "Kısa",
         "Arif",
         "Öğrenci",
-        "Lise"
+        "Lise",
+        "Babaannesiyle"
       ]
     },
     {
@@ -15046,7 +15151,7 @@
         "Nazan",
         "Baba",
         "Aile",
-        "Başaran"
+        "Almanya"
       ]
     },
     {
@@ -15080,7 +15185,7 @@
         "Şükrü",
         "Anne",
         "Ev",
-        "Başaran"
+        "Fransız"
       ]
     },
     {
@@ -15104,10 +15209,10 @@
       "check": "Bizimkiler komşusu | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Salih Kalyon",
-        "Sedat",
         "Kapı",
         "Telaş",
-        "Komşu"
+        "Komşu",
+        "Apartmandaki"
       ]
     },
     {
@@ -15363,9 +15468,9 @@
       "taboo": [
         "Miray Daner",
         "Halil İbrahim",
-        "Leto",
         "Aşk",
-        "Aile"
+        "Aile",
+        "Güçlü"
       ]
     },
     {
@@ -15390,9 +15495,9 @@
       "taboo": [
         "Burak Sevinç",
         "Zeynep",
-        "Leto",
         "Abi",
-        "Halil İbrahim"
+        "Halil İbrahim",
+        "Güçlü"
       ]
     },
     {
@@ -15416,10 +15521,10 @@
       "check": "Hudutsuz Sevda kötüsü | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Mesut Akusta",
-        "Leto",
         "Baba",
         "Mafya",
-        "Zalim"
+        "Zalim",
+        "Silah"
       ]
     },
     {
@@ -15443,10 +15548,10 @@
       "check": "Hudutsuz Sevda hanımağası",
       "taboo": [
         "Asuman Dabak",
-        "Leto",
         "Konak",
         "Rızvan",
-        "Hanımağa"
+        "Hanımağa",
+        "Konağın"
       ]
     },
     {
@@ -15500,7 +15605,7 @@
         "Sokak",
         "Soysalan",
         "Rüya",
-        "Ali"
+        "Yaşta"
       ]
     },
     {
@@ -15526,8 +15631,8 @@
         "Bertan Asllani",
         "Asi",
         "Yaman",
-        "Soysalan",
-        "Kardeş"
+        "Kardeş",
+        "Özel"
       ]
     },
     {
@@ -15592,10 +15697,10 @@
       "check": "Yabani kötüsü | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Yurdaer Okur",
-        "Soysalan",
         "Kötü",
         "Hastane",
-        "Neslihan"
+        "Neslihan",
+        "Özel"
       ]
     },
     {
@@ -16462,8 +16567,8 @@
         "Ferhat Yılmaz",
         "Memoli",
         "Polis",
-        "Rambo",
-        "Komiser"
+        "Komiser",
+        "Biraz"
       ]
     },
     {
@@ -16798,10 +16903,10 @@
       "check": "Leyla ile Mecnun Bünyamin'i | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Sarp Aydınoğlu",
-        "Benjamin",
         "Absürt",
         "Kireçburnu",
-        "Mecnun"
+        "Mecnun",
+        "Asıl"
       ]
     },
     {
@@ -17000,11 +17105,11 @@
       },
       "check": "Kurtlar Vadisi ajanı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Feller",
         "Gladyo",
         "Polat",
         "CIA",
-        "Pusu"
+        "Pusu",
+        "Amerikan"
       ]
     },
     {
@@ -17081,11 +17186,11 @@
       },
       "check": "Kurtlar Vadisi veliahdı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Çakır",
         "Süleyman",
         "Memati",
         "Polat",
-        "Nesrin"
+        "Nesrin",
+        "Yeraltı"
       ]
     },
     {
@@ -17135,11 +17240,11 @@
       },
       "check": "Kurtlar Vadisi sağ kolu | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Cahit Şaher",
         "Polat",
         "Tapınakçılar",
         "Ajan",
-        "Pusu"
+        "Pusu",
+        "Kahramanın"
       ]
     },
     {
@@ -17163,10 +17268,10 @@
       "check": "Kurtlar Vadisi savcısı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Çiğdem Batur",
-        "Savcı",
         "Polat",
         "Adalet",
-        "Mahkeme"
+        "Mahkeme",
+        "Adalete"
       ]
     },
     {
@@ -17504,7 +17609,7 @@
         "Azer",
         "Selim",
         "Amca",
-        "Koçovalı"
+        "Ailesinin"
       ]
     },
     {
@@ -17558,7 +17663,7 @@
         "Cumali",
         "Uluç",
         "Silah",
-        "Koçovalı"
+        "Mahallenin"
       ]
     },
     {
@@ -17697,10 +17802,10 @@
       "check": "Poyraz Karayel albayı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "İsmail Düvenci",
-        "Albay",
         "Komşu",
         "Poyraz",
-        "Emekli"
+        "Emekli",
+        "Askerdir"
       ]
     },
     {
@@ -18533,7 +18638,7 @@
         "Ömer",
         "Çimen",
         "Lise",
-        "Ünal"
+        "Resm"
       ]
     },
     {
@@ -18781,10 +18886,10 @@
       "check": "Özel Çamlıca Lisesi'nin en unutulmaz öğrencisi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Kemal Sunal",
-        "İnek",
         "Güdük",
-        "Şaban",
-        "Mektup"
+        "Mektup",
+        "Sınıfın",
+        "Sevilen"
       ]
     },
     {
@@ -18808,10 +18913,10 @@
       "check": "Hababam Sınıfı'nın şakacı öğrencisi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Halit Akçatepe",
-        "Güdük",
         "Mektup",
         "Kısa",
-        "Necmi"
+        "Sınıfın",
+        "Ufak"
       ]
     },
     {
@@ -18835,10 +18940,10 @@
       "check": "Hababam Sınıfı'nın yakışıklı öğrencisi",
       "taboo": [
         "Tarık Akan",
-        "Damat",
         "Bebek",
-        "Ferit",
-        "Çapkın"
+        "Çapkın",
+        "Sınıfın",
+        "Yakışıklı"
       ]
     },
     {
@@ -18862,10 +18967,10 @@
       "check": "Özel Çamlıca Lisesi'nin müdür muavini",
       "taboo": [
         "Münir Özkul",
-        "Mahmut Hoca",
-        "Kel",
         "Müdür",
-        "Tarih"
+        "Tarih",
+        "Özel",
+        "Çamlıca"
       ]
     },
     {
@@ -18891,8 +18996,8 @@
         "Şener Şen",
         "Beden",
         "Eşofman",
-        "Ekrem",
-        "Düdük"
+        "Düdük",
+        "Kırmızı"
       ]
     },
     {
@@ -18918,8 +19023,8 @@
         "Adile Naşit",
         "Zil",
         "Mutfak",
-        "Hafize",
-        "Yemek"
+        "Yemek",
+        "Yatılı"
       ]
     },
     {
@@ -18957,10 +19062,10 @@
       "check": "Tosun Paşa filmindeki gerçek İskenderiye paşası | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Mısır",
-        "Paşa",
         "Yeşil Vadi",
         "Vali",
-        "Hakiki"
+        "Kahire",
+        "Sarayı"
       ]
     },
     {
@@ -18984,10 +19089,10 @@
       "check": "Tellioğulları ailesinin kurnaz reisi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şener Şen",
-        "Tellioğlu",
-        "Lütfü",
         "Seferoğlu",
-        "Yeşil Vadi"
+        "Yeşil Vadi",
+        "Rakip",
+        "Aileyle"
       ]
     },
     {
@@ -19010,11 +19115,11 @@
       },
       "check": "Leyla'nın babası ve Yeşil Vadi'nin sahibi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Daver",
         "Leyla",
         "Yeşil Vadi",
         "Baba",
-        "Kız"
+        "Kız",
+        "İskenderiye"
       ]
     },
     {
@@ -19045,10 +19150,10 @@
       "check": "Neşeli Günler'in palavracı amcası | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şener Şen",
-        "Ziya",
         "Atma",
         "Aslan",
-        "Çakı"
+        "Çakı",
+        "Sokakta"
       ]
     },
     {
@@ -19074,8 +19179,8 @@
         "Münir Özkul",
         "Turşu",
         "Sirke",
-        "Kazım",
-        "Saadet"
+        "Saadet",
+        "Eşiyle"
       ]
     },
     {
@@ -19101,8 +19206,8 @@
         "Adile Naşit",
         "Limon",
         "Turşu",
-        "Saadet",
-        "Kazım"
+        "Kazım",
+        "Turşucu"
       ]
     },
     {
@@ -19126,10 +19231,10 @@
       "check": "Mahallenin aşık sokak temizlikçisi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Kemal Sunal",
-        "Apti",
         "Çöpçü",
         "Hacer",
-        "Zabıta"
+        "Zabıta",
+        "Mahallenin"
       ]
     },
     {
@@ -19153,10 +19258,10 @@
       "check": "Mahallenin kibirli zabıta memuru | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şener Şen",
-        "Zabıta",
-        "Şakir",
         "Rüşvet",
-        "Hacer"
+        "Hacer",
+        "Yetkisini",
+        "Zorlayarak"
       ]
     },
     {
@@ -19180,10 +19285,10 @@
       "check": "Apti ve Şakir'in aşık olduğu mahalle kızı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Ayşen Gruda",
-        "Hacer",
         "Temizlik",
         "Apti",
-        "Şakir"
+        "Şakir",
+        "Temizlikçilik"
       ]
     },
     {
@@ -19207,10 +19312,10 @@
       "check": "Ağalık düzenine başkaldıran köylü genç",
       "taboo": [
         "Kemal Sunal",
-        "Feyzo",
         "Başlık Parası",
         "Maho Ağa",
-        "Gülo"
+        "Gülo",
+        "Askerden"
       ]
     },
     {
@@ -19234,10 +19339,10 @@
       "check": "Köyün acımasız ve komik ağası",
       "taboo": [
         "Şener Şen",
-        "Maho",
-        "Ağa",
         "Ağam",
-        "Hela"
+        "Hela",
+        "Köyün",
+        "Hakimi"
       ]
     },
     {
@@ -19261,10 +19366,10 @@
       "check": "Feyzo'nun rakibi kurnaz köylü | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "İlyas Salman",
-        "Bilo",
         "Gülo",
         "Başlık",
-        "Maho"
+        "Maho",
+        "Köyün"
       ]
     },
     {
@@ -19288,10 +19393,10 @@
       "check": "Kırmızı minibüsüyle efsaneleşen muavin şoför | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "İlyas Salman",
-        "Abbas",
         "Minibüs",
         "Şakir",
-        "Muavin"
+        "Muavin",
+        "Şoförünün"
       ]
     },
     {
@@ -19315,10 +19420,10 @@
       "check": "Çiçek Abbas'ın acımasız ustası dolmuşçu | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şener Şen",
-        "Şakir",
         "Dolmuş",
         "Abbas",
-        "Ford"
+        "Ford",
+        "Çapkın"
       ]
     },
     {
@@ -19342,10 +19447,10 @@
       "check": "Kırmızı kamyonlu aşık ve pişman şoför",
       "taboo": [
         "Kadir İnanır",
-        "İlyas",
         "Kamyon",
         "Al Yazma",
-        "Asya"
+        "Asya",
+        "Baraj"
       ]
     },
     {
@@ -19369,10 +19474,10 @@
       "check": "Al yazmalı fedakar anne | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Türkan Şoray",
-        "Asya",
         "Emek",
         "Sevgi",
-        "Yazma"
+        "Yazma",
+        "Sevdiği"
       ]
     },
     {
@@ -19396,10 +19501,10 @@
       "check": "Asya ve oğluna emek veren iyi kalpli adam | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Ahmet Mekin",
-        "Cemşit",
         "Emek",
         "Samet",
-        "Baba"
+        "Baba",
+        "Gününde"
       ]
     },
     {
@@ -19423,10 +19528,10 @@
       "check": "Uzaylılarca kaçırılan kurnaz halıcı",
       "taboo": [
         "Cem Yılmaz",
-        "Arif",
         "Halıcı",
         "Logar",
-        "216"
+        "216",
+        "Karaköy"
       ]
     },
     {
@@ -19450,10 +19555,10 @@
       "check": "G.O.R.A. gezegeninin zalim komutanı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Cem Yılmaz",
-        "Logar",
-        "Komutan",
         "Ceku",
-        "Kral"
+        "Kral",
+        "Gezegenin",
+        "Kötü"
       ]
     },
     {
@@ -19477,10 +19582,10 @@
       "check": "İnsan olmak isteyen duygusal robot | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Ozan Güven",
-        "216",
-        "Robot",
         "Arif",
-        "GORA"
+        "GORA",
+        "Uzay",
+        "Hapishanesinde"
       ]
     },
     {
@@ -19504,10 +19609,10 @@
       "check": "Zindandaki rasta saçlı Türk rehber | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Rasim Öztekin",
-        "Bob Marley",
-        "Faruk",
         "Rasta",
-        "Kaçış"
+        "Kaçış",
+        "Uzay",
+        "Hapishanesindeki"
       ]
     },
     {
@@ -19531,10 +19636,10 @@
       "check": "Gezegenin yeraltı bilgesi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Özkan Uğur",
-        "Garavel",
-        "Usta",
         "Kör",
-        "Bilge"
+        "Bilge",
+        "Kahramana",
+        "Uzay"
       ]
     },
     {
@@ -19558,10 +19663,10 @@
       "check": "Arif'in aşık olduğu uzaylı prenses | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Özge Özberk",
-        "Ceku",
-        "Prenses",
         "Logar",
-        "GORA"
+        "GORA",
+        "Uzak",
+        "Gezegenin"
       ]
     },
     {
@@ -19585,10 +19690,10 @@
       "check": "İkonik film yapımcısı karakter | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Cem Yılmaz",
-        "Erşan",
-        "Kuneri",
         "Yapımcı",
-        "Bıyık"
+        "Bıyık",
+        "Seksenlerde",
+        "Türde"
       ]
     },
     {
@@ -19612,10 +19717,10 @@
       "check": "Villasını kumara açan başroldeki genç | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şafak Sezer",
-        "Özgür",
         "Villa",
         "Kumar",
-        "Sabri"
+        "Sabri",
+        "Arkadaşlarıyla"
       ]
     },
     {
@@ -19639,10 +19744,10 @@
       "check": "Kumarhaneyi organize eden sinirli abi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Aydemir Akbaş",
-        "Sabri",
         "Kumar",
-        "Abi",
-        "Özgür"
+        "Özgür",
+        "Dolapdereli",
+        "Girişken"
       ]
     },
     {
@@ -19665,11 +19770,11 @@
       },
       "check": "'Hedef ben miyim?' sorusunun muhatabı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Tayfun",
         "Hedef",
         "Ekrem",
         "Kolpaçino",
-        "Ali"
+        "Ali",
+        "Mafya"
       ]
     },
     {
@@ -19699,11 +19804,11 @@
       },
       "check": "Altılı ganyan tutkunu komik dolandırıcı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Ganyotçu",
         "Altılı",
         "At",
         "Kolpaçino",
-        "Yarış"
+        "Yarış",
+        "Ekibin"
       ]
     },
     {
@@ -19727,10 +19832,10 @@
       "check": "Televizyonu çalıştıran mucit tamirci | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Yılmaz Erdoğan",
-        "Emin",
-        "Deli",
         "Akü",
-        "Vizontele"
+        "Vizontele",
+        "Herkesin",
+        "Kasabanın"
       ]
     },
     {
@@ -19754,10 +19859,10 @@
       "check": "Kasabaya televizyon getiren belediye başkanı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Altan Erkekli",
-        "Nazmi",
         "Başkan",
         "Belediye",
-        "Vizontele"
+        "Vizontele",
+        "Kasabanın"
       ]
     },
     {
@@ -19788,10 +19893,10 @@
       "check": "İstanbul'un ünlü araba hırsızlığı lideri | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Yılmaz Erdoğan",
-        "Asım",
-        "Noyan",
         "Organize",
-        "Süpermen"
+        "Süpermen",
+        "Kendine",
+        "Etik"
       ]
     },
     {
@@ -19815,10 +19920,10 @@
       "check": "Suç dünyasına bulaşan Süpermen kostümlü genç | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Tolga Çevik",
-        "Samet",
-        "Süpermen",
         "Asım",
-        "Kostüm"
+        "Kostüm",
+        "Barlarda",
+        "Süper"
       ]
     },
     {
@@ -19842,10 +19947,10 @@
       "check": "Çeteyi köşeye sıkıştıran mafya babası | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Cem Yılmaz",
-        "Müslüm",
-        "Duralmaz",
         "Mafya",
-        "Organize"
+        "Organize",
+        "Tehlikeli",
+        "Acımasız"
       ]
     },
     {
@@ -19911,10 +20016,10 @@
       "check": "35 yıl hapis yatan efsanevi dağ eşkıyası | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şener Şen",
-        "Eşkıya",
-        "Baran",
         "Keje",
-        "Cumali"
+        "Cumali",
+        "Otuz",
+        "Hapis"
       ]
     },
     {
@@ -19938,10 +20043,10 @@
       "check": "Eşkıya'nın can dostu genç sokak delikanlısı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Uğur Yücel",
-        "Cumali",
         "Eşkıya",
         "Tarlabaşı",
-        "Emel"
+        "Emel",
+        "İstanbul"
       ]
     },
     {
@@ -19964,11 +20069,11 @@
       },
       "check": "Otuz beş yıl tek kelime konuşmayan kadın | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Keje",
         "Sermin",
         "Eşkıya",
         "Baran",
-        "Konuşmayan"
+        "Konuşmayan",
+        "Otuz"
       ]
     },
     {
@@ -19992,10 +20097,10 @@
       "check": "Oğlunu dedesine emanet eden gazeteci baba | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Fikret Kuşkan",
-        "Sadık",
         "Deniz",
         "Hüseyin",
-        "Gazeteci"
+        "Gazeteci",
+        "Ailesinin"
       ]
     },
     {
@@ -20019,10 +20124,10 @@
       "check": "'Ona bir oda ver baba' diyen oğlunun acılı babası | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Çetin Tekindor",
-        "Hüseyin",
         "Oda",
         "Sadık",
-        "Çiftlik"
+        "Çiftlik",
+        "Çiftliğin"
       ]
     },
     {
@@ -20045,11 +20150,11 @@
       },
       "check": "Çizgi roman tutkunu küçük torun | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Deniz",
         "Çizgi Roman",
         "Sadık",
         "Dede",
-        "Çocuk"
+        "Çocuk",
+        "Annesini"
       ]
     },
     {
@@ -20073,10 +20178,10 @@
       "check": "Polisten kaçtığı için hapse düşen talihsiz adam | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Ferhan Şensoy",
-        "İbrahim",
         "Pardon",
         "Polis",
-        "Hapis"
+        "Hapis",
+        "Askerden"
       ]
     },
     {
@@ -20100,10 +20205,10 @@
       "check": "Arkadaşı yüzünden suçsuz yere hapse giren adam | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Rasim Öztekin",
-        "Muzo",
         "Pardon",
         "İbrahim",
-        "Büfe"
+        "Büfe",
+        "Arkadaşını"
       ]
     },
     {
@@ -20127,10 +20232,10 @@
       "check": "Asker kaçağıyken örgüt üyesi sanılan mahkum | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Ali Çatalbaş",
-        "Aydın",
         "Asker Kaçağı",
         "Pardon",
-        "Koğuş"
+        "Koğuş",
+        "Taksim"
       ]
     },
     {
@@ -20154,10 +20259,10 @@
       "check": "Sivaslı kurnaz tüpçü | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Ahmet Kural",
-        "Tüpçü",
-        "Fikret",
         "Düğün Dernek",
-        "Sivas"
+        "Sivas",
+        "Köyünde",
+        "Dağıtan"
       ]
     },
     {
@@ -20181,10 +20286,10 @@
       "check": "Oğlunu evlendirmeye çalışan Sivaslı baba | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Rasim Öztekin",
-        "İsmail",
         "Düğün",
         "Damat",
-        "Sivas"
+        "Sivas",
+        "Yurt"
       ]
     },
     {
@@ -20208,10 +20313,10 @@
       "check": "Sahte şeytan çıkaran papaz | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şafak Sezer",
-        "Fikret",
-        "Papaz",
         "Kutsal Damacana",
-        "Şeytan"
+        "Şeytan",
+        "Eskiden",
+        "Gemilerde"
       ]
     },
     {
@@ -20235,10 +20340,10 @@
       "check": "Sahte papazın zangoç yardımcısı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Ersin Korkut",
-        "Asım",
         "Papaz",
         "Zangoç",
-        "Damacana"
+        "Damacana",
+        "Arkadaşının"
       ]
     },
     {
@@ -20262,10 +20367,10 @@
       "check": "Koreli yetim kızı kurtaran kahraman Türk astsubay | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "İsmail Hacıoğlu",
-        "Süleyman",
         "Ayla",
         "Kore",
-        "Astsubay"
+        "Astsubay",
+        "Savaşı"
       ]
     },
     {
@@ -20288,11 +20393,11 @@
       },
       "check": "Türk askerinin sahiplendiği Koreli küçük kız | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Ayla",
         "Kore",
         "Yetim",
         "Süleyman",
-        "Kim"
+        "Kim",
+        "Savaşı"
       ]
     },
     {
@@ -20315,11 +20420,11 @@
       },
       "check": "'Sen uyursan ölürsün' diyen sınır karakolu komutanı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Mete Horozoğlu",
-        "Yüzbaşı",
         "Nefes",
         "Karakol",
-        "Doktor"
+        "Doktor",
+        "Komando",
+        "Tugayında"
       ]
     },
     {
@@ -20343,10 +20448,10 @@
       "check": "Zengin hayatını bırakıp Özel Kuvvetler'e giren komando | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Çağlar Ertuğrul",
-        "Oğuz",
         "Dağ",
         "Bekir",
-        "Bordo Bereli"
+        "Bordo Bereli",
+        "Bedelli"
       ]
     },
     {
@@ -20370,10 +20475,10 @@
       "check": "Asi ruhlu, Özel Kuvvetler keskin nişancısı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Ufuk Bayraktar",
-        "Bekir",
         "Dağ",
         "Oğuz",
-        "Nişancı"
+        "Nişancı",
+        "Tavırları"
       ]
     },
     {
@@ -20397,10 +20502,10 @@
       "check": "Özel Kuvvetler timinin fedakar komutanı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Murat Serezli",
-        "Veysel",
-        "Yarbay",
         "Dağ",
-        "Fırtına"
+        "Fırtına",
+        "Genci",
+        "Özel"
       ]
     },
     {
@@ -20424,10 +20529,10 @@
       "check": "Sahte dünür olan panik avizeci | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Engin Günaydın",
-        "Fikret",
-        "Fiko",
         "Aile Arasında",
-        "Solmaz"
+        "Solmaz",
+        "Eşinden",
+        "Ayrılmış"
       ]
     },
     {
@@ -20451,10 +20556,10 @@
       "check": "Kızı için sahte aile kuran neşeli şarkıcı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Demet Evgar",
-        "Solmaz",
         "Aile Arasında",
         "Adana",
-        "Fikret"
+        "Fikret",
+        "Kızının"
       ]
     },
     {
@@ -20478,10 +20583,10 @@
       "check": "Turuncu gömlekli kaba ve iyi kalpli tipleme | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şahan Gökbakar",
-        "Recep",
-        "İvedik",
         "Güngören",
-        "Böhöhöyt"
+        "Böhöhöyt",
+        "Sekiz",
+        "Filmlik"
       ]
     },
     {
@@ -20512,10 +20617,10 @@
       "check": "Geyikli'den babasını aramaya çıkan klarnetçi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Ata Demirer",
-        "Hüseyin",
-        "Badem",
         "Klarnet",
-        "Geyikli"
+        "Geyikli",
+        "Çanakkale",
+        "Köyünde"
       ]
     },
     {
@@ -20539,10 +20644,10 @@
       "check": "Hüseyin'e yardım eden dobra pavyon şarkıcısı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Demet Akbağ",
-        "Firuzan",
         "Pavyon",
         "Klarnet",
-        "Hüseyin"
+        "Hüseyin",
+        "İstanbul"
       ]
     },
     {
@@ -20566,10 +20671,10 @@
       "check": "Aşkı uğruna hayatını tüketen efsane aşık | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Haluk Bilginer",
-        "Bekir",
         "Masumiyet",
         "Uğur",
-        "Zeki Demirkubuz"
+        "Zeki Demirkubuz",
+        "Kadına"
       ]
     },
     {
@@ -20592,11 +20697,11 @@
       },
       "check": "Hapisteki sevgilisinin peşinden giden kadın | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Uğur",
         "Zagor",
         "Masumiyet",
         "Kader",
-        "Bekir"
+        "Bekir",
+        "Güçlü"
       ]
     },
     {
@@ -20634,10 +20739,10 @@
       "check": "Kolera Sokağı'nın koruyucusu berber çırağı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Okan Bayülgen",
-        "Salih",
         "Kolera",
         "Ağır Roman",
-        "Tina"
+        "Tina",
+        "Mahalle"
       ]
     },
     {
@@ -20661,10 +20766,10 @@
       "check": "Salih'in aşık olduğu Kolera Sokağı kadını | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Müjde Ar",
-        "Tina",
         "Kolera",
         "Salih",
-        "Ağır Roman"
+        "Ağır Roman",
+        "Mahallede"
       ]
     },
     {
@@ -20688,10 +20793,10 @@
       "check": "Kolera Sokağı'nın efsanevi eski kabadayısı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Savaş Dinçel",
-        "Arap Sado",
         "Kolera",
         "Çakı",
-        "Salih"
+        "Salih",
+        "Mahallenin"
       ]
     },
     {
@@ -20715,10 +20820,10 @@
       "check": "Sadık kurduyla savaşan Hun savaşçısı",
       "taboo": [
         "Kartal Tibet",
-        "Tarkan",
         "Kurt",
         "Atıl",
-        "Hun"
+        "Hun",
+        "Bozkırlarda"
       ]
     },
     {
@@ -20742,10 +20847,10 @@
       "check": "Bizans kalelerini fetheden Türk cengaveri | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Cüneyt Arkın",
-        "Battal Gazi",
         "Bizans",
         "Malatya",
-        "Kılıç"
+        "Kılıç",
+        "Babasının"
       ]
     },
     {
@@ -20769,10 +20874,10 @@
       "check": "Öleceğini sanıp mafyaya kafa tutan memur | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Kemal Sunal",
-        "Mülayim",
-        "Bombacı",
         "Gaddar Kerim",
-        "Korkak"
+        "Korkak",
+        "Patronunun",
+        "Sömürdüğü"
       ]
     },
     {
@@ -20795,11 +20900,11 @@
       },
       "check": "Mülayim'i vurmak için tutulan kiralık katil | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Gaddar",
-        "Kerim",
         "Katil",
         "Mülayim",
-        "Korkusuz"
+        "Korkusuz",
+        "Korkutucu",
+        "Kiralık"
       ]
     },
     {
@@ -20823,10 +20928,10 @@
       "check": "Miras için İstanbul'a gelen sakar genç | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Kemal Sunal",
-        "Sakar",
-        "Şakir",
         "Miras",
-        "Gardırop Fuat"
+        "Gardırop Fuat",
+        "Amcasından",
+        "Kalan"
       ]
     },
     {
@@ -20849,11 +20954,11 @@
       },
       "check": "Sakar Şakir'in başına bela olan dev kabadayı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Gardırop",
-        "Fuat",
         "Şakir",
         "Kabadayı",
-        "Ünal Gürel"
+        "Ünal Gürel",
+        "Karısının",
+        "Sevda"
       ]
     },
     {
@@ -20877,10 +20982,10 @@
       "check": "Yanlışlıkla büyük kabadayı sanılan saf aşık | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Kemal Sunal",
-        "Hüsnü",
-        "Yedi Bela",
         "Kabadayı",
-        "Malik"
+        "Malik",
+        "Mahallede",
+        "Çıkan"
       ]
     },
     {
@@ -20931,10 +21036,10 @@
       "check": "Altın bozdurmaya gelen 4 kardeşin ağabeyi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Zeki Alasya",
-        "Himmet",
         "Altın",
         "Köyden İndim",
-        "Kardeş"
+        "Kardeş",
+        "Tarlasında"
       ]
     },
     {
@@ -20958,10 +21063,10 @@
       "check": "Altın peşindeki 4 kardeşten biri | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Kemal Sunal",
-        "Saffet",
         "Altın",
         "Himmet",
-        "Ankara"
+        "Ankara",
+        "Define"
       ]
     },
     {
@@ -20984,11 +21089,11 @@
       },
       "check": "Kardeşlerin altınlarına göz diken kurnaz kuyumcu | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Ali Rıza",
         "Kuyumcu",
         "Altın",
-        "Emmi",
-        "Ankara"
+        "Ankara",
+        "Kuyumculuk",
+        "Hemşehrilerini"
       ]
     },
     {
@@ -21013,9 +21118,9 @@
       "taboo": [
         "Kemal Sunal",
         "Davaro",
-        "Memo",
         "Sülo",
-        "Kan Davası"
+        "Kan Davası",
+        "Almanya"
       ]
     },
     {
@@ -21039,10 +21144,10 @@
       "check": "Mezara diri diri yatan sahte ölü kan davalı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şener Şen",
-        "Sülo",
         "Davaro",
         "Mezar",
-        "Memo"
+        "Memo",
+        "Hapisten"
       ]
     },
     {
@@ -21066,10 +21171,10 @@
       "check": "Vahşi Batı'ya giden Osmanlı subayı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Cem Yılmaz",
-        "Aziz Vefa",
         "Yahşi Batı",
         "Kovboy",
-        "Elmas"
+        "Elmas",
+        "Osmanlı"
       ]
     },
     {
@@ -21093,10 +21198,10 @@
       "check": "Aziz Vefa'nın görev ortağı Osmanlı memuru | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Ozan Güven",
-        "Lemi",
-        "Galip",
         "Yahşi Batı",
-        "Aziz"
+        "Aziz",
+        "Amerika",
+        "Değerli"
       ]
     },
     {
@@ -21120,10 +21225,10 @@
       "check": "Kendini büyük sihirbaz sanan hokkabaz | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Cem Yılmaz",
-        "İskender",
         "Hokkabaz",
         "Sihirbaz",
-        "Maradona"
+        "Maradona",
+        "Kendini"
       ]
     },
     {
@@ -21147,10 +21252,10 @@
       "check": "Hokkabaz İskender'in yardımcısı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Tuna Orhan",
-        "Maradona",
         "Sait",
         "Hokkabaz",
-        "İskender"
+        "İskender",
+        "İllüzyonistin"
       ]
     },
     {
@@ -21174,10 +21279,10 @@
       "check": "Midyat'ın ilk kadın belediye başkanı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Demet Akbağ",
-        "Xate",
         "Hükümet Kadın",
         "Midyat",
-        "Başkan"
+        "Başkan",
+        "Okuma"
       ]
     },
     {
@@ -21201,10 +21306,10 @@
       "check": "Mafya cinayetine şahit olan düğün çalgıcısı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Murat Cemcir",
-        "Salih",
         "Çalgı Çengi",
         "Gürkan",
-        "Müzisyen"
+        "Müzisyen",
+        "Düğün"
       ]
     },
     {
@@ -21228,10 +21333,10 @@
       "check": "Çalgı Çengi'nin darbuka çalan şarkıcısı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Ahmet Kural",
-        "Gürkan",
         "Çalgı Çengi",
         "Salih",
-        "Darbuka"
+        "Darbuka",
+        "Ankaralı"
       ]
     },
     {
@@ -21282,10 +21387,10 @@
       "check": "'Ben bu oyunu bozarım' diyen efsanevi mahkum | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Kadir İnanır",
-        "Tatar",
-        "Ramazan",
         "Oyun",
-        "Hapishane"
+        "Hapishane",
+        "Toprak",
+        "Ağasının"
       ]
     },
     {
@@ -21316,10 +21421,10 @@
       "check": "Almanya diye İstanbul'a indirilen saf köylü | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "İlyas Salman",
-        "Bilo",
         "Banker",
         "Maho",
-        "Almanya"
+        "Almanya",
+        "Götürülme"
       ]
     },
     {
@@ -21343,10 +21448,10 @@
       "check": "'Yaptım ama bi sor niye yaptım' diyen uyanık banker | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şener Şen",
-        "Maho",
         "Banker",
         "Bilo",
-        "Dolandırıcı"
+        "Dolandırıcı",
+        "Köylülere"
       ]
     },
     {
@@ -21370,10 +21475,10 @@
       "check": "'Sen mi büyüksün? Ben Yaşar Usta!' diyen onurlu marangoz baba | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Münir Özkul",
-        "Yaşar Usta",
         "Saim Bey",
         "Marangoz",
-        "Bizim Aile"
+        "Bizim Aile",
+        "Dört"
       ]
     },
     {
@@ -21445,10 +21550,10 @@
       "check": "Gırgıriye'nin kemancı aşığı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Müjdat Gezen",
-        "Bayram",
         "Gırgıriye",
         "Keman",
-        "Güldaniye"
+        "Güldaniye",
+        "Sulukuleli"
       ]
     },
     {
@@ -21472,10 +21577,10 @@
       "check": "Eski İstanbul beyefendisi müzik organizatörü | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şener Şen",
-        "Muhsin",
         "Ali Nazik",
         "Yavuz Turgul",
-        "Beyefendi"
+        "Beyefendi",
+        "Beyoğlu"
       ]
     },
     {
@@ -21506,10 +21611,10 @@
       "check": "Gece radyo programcısı ikonik karakter | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Nejat İşler",
-        "Kaan",
         "Radyo",
         "Kaybedenler",
-        "Kadıköy"
+        "Kadıköy",
+        "Yayınevinin"
       ]
     },
     {
@@ -21533,10 +21638,10 @@
       "check": "Kaybedenler Kulübü'nün sahaf radyo sunucusu | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Yiğit Özşener",
-        "Mete",
         "Sahaf",
         "Kaybedenler",
-        "Kaan"
+        "Kaan",
+        "Kadıköy"
       ]
     },
     {
@@ -21560,10 +21665,10 @@
       "check": "Kapadokya'da otel işleten kibirli aydın tiyatrocu | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Haluk Bilginer",
-        "Aydın",
         "Kış Uykusu",
         "Kapadokya",
-        "Nuri Bilge"
+        "Nuri Bilge",
+        "Babasından"
       ]
     },
     {
@@ -21587,10 +21692,10 @@
       "check": "'İcat çıkarma' diyen Seksenler babası | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Rasim Öztekin",
-        "Fehmi",
         "İcat Çıkarma",
         "Seksenler",
-        "Baba"
+        "Ailenin",
+        "Otoriter"
       ]
     },
     {
@@ -21614,10 +21719,10 @@
       "check": "Mahallenin aşık plakçısı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Serhat Kılıç",
-        "Ergun",
-        "Plak",
         "Nazlı",
-        "Seksenler"
+        "Seksenler",
+        "Mahallede",
+        "Müzik"
       ]
     },
     {
@@ -21641,10 +21746,10 @@
       "check": "'Bana her yol Paris' diyen uyanık işportacı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Hakan Bulut",
-        "Butik Ali",
         "Paris",
         "Seksenler",
-        "Kaçak"
+        "Kaçak",
+        "Mahallenin"
       ]
     },
     {
@@ -21668,10 +21773,10 @@
       "check": "Samatya'nın usta kebapçısı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şener Şen",
-        "Ali Haydar",
         "Samatya",
         "Kebap",
-        "İkinci Bahar"
+        "İkinci Bahar",
+        "Gaziantepli"
       ]
     },
     {
@@ -21695,10 +21800,10 @@
       "check": "Kebapçıya aşçı giren Antepli onurlu kadın | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Türkan Şoray",
-        "Hanım",
         "Samatya",
         "Antep",
-        "İkinci Bahar"
+        "İkinci Bahar",
+        "İhtiyacı"
       ]
     },
     {
@@ -21722,10 +21827,10 @@
       "check": "Çengelköy'ün efsanevi fedakar babası | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şevket Altuğ",
-        "Fiko",
         "Süper Baba",
         "Çengelköy",
-        "Bana Bir Masal"
+        "Bana Bir Masal",
+        "Yaşayan"
       ]
     },
     {
@@ -21756,10 +21861,10 @@
       "check": "'Hastasıyız dede' diyen çakalların reisi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şevket Çoruh",
-        "Gökhan",
-        "Kayınço",
         "Çakallarla Dans",
-        "Hastasıyız"
+        "Hastasıyız",
+        "Arkadaşının",
+        "Çaldığı"
       ]
     },
     {
@@ -21790,10 +21895,10 @@
       "check": "Çakalların kavgacı köftecisi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Timur Acar",
-        "Necmi",
-        "Köfte",
         "Çakallarla Dans",
-        "Kavga"
+        "Kavga",
+        "Uyuşturucu",
+        "Bağımlısı"
       ]
     },
     {
@@ -21817,10 +21922,10 @@
       "check": "Eşinden korkan panik muhasebeci çakal | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "İlker Ayrık",
-        "Servet",
         "Muhasebeci",
         "Fatma",
-        "Çakallarla Dans"
+        "Şirketin",
+        "Muhasebecisidir"
       ]
     },
     {
@@ -21844,10 +21949,10 @@
       "check": "Bağlanma korkusu olan yalnız aşçı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Cemal Hünal",
-        "Alper",
         "Issız Adam",
         "Ada",
-        "Restoran"
+        "Restoran",
+        "Restoranı"
       ]
     },
     {
@@ -21871,10 +21976,10 @@
       "check": "Havuçlu kekiyle ünlü aşık tasarımcı kadın | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Melis Birkan",
-        "Ada",
         "Havuçlu Kek",
         "Issız Adam",
-        "Alper"
+        "Alper",
+        "Taksim"
       ]
     },
     {
@@ -21898,10 +22003,10 @@
       "check": "Minibüste altılı ganyanı tutturan şanslı memur | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Kemal Sunal",
-        "Niyazi",
-        "Atla Gel Şaban",
         "Altılı",
-        "At Yarışı"
+        "At Yarışı",
+        "Maaşı",
+        "Yetmeyen"
       ]
     },
     {
@@ -21925,10 +22030,10 @@
       "check": "Evde temizlik yapan kılıbık koca | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Kemal Sunal",
-        "Kamil",
         "Kılıbık",
         "Mihrimah",
-        "Temizlik"
+        "Temizlik",
+        "Karısının"
       ]
     },
     {
@@ -21959,10 +22064,10 @@
       "check": "Polis teşkilatındaki mafya köstebeği kayıp kardeş | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Aras Bulut İynemli",
-        "Mert",
-        "Umut",
         "Coşkun",
-        "İçerde"
+        "İçerde",
+        "Mafya",
+        "Liderinin"
       ]
     },
     {
@@ -21986,10 +22091,10 @@
       "check": "'Yeğenim' diyen acımasız kebapçı mafya babası | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Çetin Tekindor",
-        "Kebapçı Celal",
-        "Celal Duman",
         "İçerde",
-        "Yeğenim"
+        "Yeğenim",
+        "Herkesin",
+        "Sıradan"
       ]
     },
     {
@@ -22013,10 +22118,10 @@
       "check": "'Albayım' diyen tutunamayan polis | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "İlker Kaleli",
-        "Poyraz",
-        "Karayel",
         "Albayım",
-        "Ayşegül"
+        "Ayşegül",
+        "Organize",
+        "Suçlarla"
       ]
     },
     {
@@ -22040,10 +22145,10 @@
       "check": "'Küresel sermaye' diyen solcu mafya üyesi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Celil Nalçakan",
-        "Zülfikar",
         "Sermaye",
         "Poyraz",
-        "Bahri"
+        "Bahri",
+        "Tuncelili"
       ]
     },
     {
@@ -22071,13 +22176,13 @@
         "kanun": true,
         "cete": false
       },
-      "check": "Tekerlekli sandalyeli derin devlet lideri | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
+      "check": "Kaynak: tr.wikipedia Kurtlar Vadisi karakterleri listesi (Altan Akışık; bastonlu, helikopter denize düşer). Tekerlekli sandalye notu yanlıştı, 2026-11-23 düzeltildi",
       "taboo": [
-        "Doğu Bey",
-        "Eşrefoğlu",
         "Aslanım",
         "Derin Devlet",
-        "Kurtlar Vadisi"
+        "Kurtlar Vadisi",
+        "Devlet",
+        "İstihbaratının"
       ]
     },
     {
@@ -22100,11 +22205,11 @@
       },
       "check": "Çakır'ı pusuya düşüren Cerrahpaşalıların lideri | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Halit",
-        "Cerrahpaşalı",
         "Çakır",
         "Polat",
-        "Kurtlar Vadisi"
+        "Kurtlar Vadisi",
+        "İstanbul",
+        "Semtiyle"
       ]
     },
     {
@@ -22135,10 +22240,10 @@
       "check": "'İsyan' şarkısıyla ağlatan incir reçeli aşığı yazar | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Halil Sezai",
-        "Metin",
         "İncir Reçeli",
         "İsyan",
-        "Duygu"
+        "Duygu",
+        "Talk"
       ]
     },
     {
@@ -22162,10 +22267,10 @@
       "check": "İncir reçeli aşığı hasta kadın | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Melike Güner",
-        "Duygu",
         "İncir Reçeli",
         "Metin",
-        "Hastalık"
+        "Hastalık",
+        "Gece"
       ]
     },
     {
@@ -22189,10 +22294,10 @@
       "check": "Çocukluk aşkına kalbini veren fotoğrafçı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Mehmet Günsür",
-        "Özgür",
         "Aşk Tesadüfleri",
         "Deniz",
-        "Fotoğrafçı"
+        "Fotoğrafçı",
+        "Çocukluğu"
       ]
     },
     {
@@ -22216,10 +22321,10 @@
       "check": "Özgür'ün çocukluk aşkı tiyatrocu | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Belçim Bilgin",
-        "Deniz",
         "Özgür",
         "Aşk Tesadüfleri",
-        "Tiyatro"
+        "Tiyatro",
+        "Yesi"
       ]
     },
     {
@@ -22256,11 +22361,11 @@
       },
       "check": "Pişmaniyeciyken babasının mirasıyla mafya babası olan saf genç | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Kemal Sunal",
         "Sahte Kabadayı",
-        "Kemal",
         "Dikiş Tutan Sabri",
-        "Pişmaniye"
+        "Pişmaniye",
+        "Babasının",
+        "Mafya"
       ]
     },
     {
@@ -22291,10 +22396,10 @@
       "check": "Balerin Duru'ya saplantılı ünlü psikiyatrist | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Ozan Güven",
-        "Can Manay",
         "Duru",
         "Fi",
-        "Psikiyatrist"
+        "Psikiyatrist",
+        "Ülkenin"
       ]
     },
     {
@@ -22318,10 +22423,10 @@
       "check": "Can Manay'ın saplantılı aşık olduğu balerin | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Serenay Sarıkaya",
-        "Duru",
         "Can Manay",
         "Fi",
-        "Balerin"
+        "Balerin",
+        "Sahnede"
       ]
     },
     {
@@ -22345,10 +22450,10 @@
       "check": "50'ler Beyoğlu kulübünde çalışan Yahudi anne | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Gökçe Bahadır",
-        "Matilda",
         "Kulüp",
         "Raşel",
-        "Çelebi"
+        "Çelebi",
+        "Yedi"
       ]
     },
     {
@@ -22372,10 +22477,10 @@
       "check": "Kulüp'ün devrimci ve renkli assolisti | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Salih Bademci",
-        "Selim",
-        "Songür",
         "Kulüp",
-        "Assolist"
+        "Assolist",
+        "Gece",
+        "Kulübünün"
       ]
     },
     {
@@ -22399,10 +22504,10 @@
       "check": "Matilda'nın geçmişini bilen kulüp müdürü | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Fırat Tanış",
-        "Çelebi",
-        "Kulüp",
         "Matilda",
-        "Müdür"
+        "Müdür",
+        "Dönemin",
+        "Gece"
       ]
     },
     {
@@ -22426,10 +22531,10 @@
       "check": "Aşk 101'in yaralı ve asi genci | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Mert Yazıcıoğlu",
-        "Sinan",
         "Aşk 101",
         "Işık",
-        "Asi"
+        "Asi",
+        "Okul"
       ]
     },
     {
@@ -22453,10 +22558,10 @@
       "check": "Lisede sürekli ticaret yapan kurnaz genç | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Selahattin Paşalı",
-        "Osman",
-        "Aşk 101",
         "Ticaret",
-        "Fındık"
+        "Fındık",
+        "Okulda",
+        "Başı"
       ]
     },
     {
@@ -22480,10 +22585,10 @@
       "check": "3 karısı 36 çocuğu olan efsane dizi karakteri | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Ercan Yazgan",
-        "Memnun",
         "Kaygısızlar",
         "Karı",
-        "Çocuk"
+        "Çocuk",
+        "Ordulu"
       ]
     },
     {
@@ -22514,10 +22619,10 @@
       "check": "Oktay'a aşık olan 90'ların çılgın liselisi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Yonca Evcimik",
-        "Bediş",
-        "Çılgın Bediş",
         "Oktay",
-        "Lise"
+        "Lise",
+        "Hayalperest",
+        "Sanatsever"
       ]
     },
     {
@@ -22541,10 +22646,10 @@
       "check": "'Ben devletim' diyen derin devlet lideri İskender Paşa | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Musa Uzunlar",
-        "İskender Büyük",
         "Kurtlar Vadisi",
         "Gladio",
-        "Polat"
+        "Polat",
+        "Ordudan"
       ]
     },
     {
@@ -22575,10 +22680,10 @@
       "check": "Üç kızı idare eden çapkın tıp öğrencisi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Tarık Akan",
-        "Ferit",
-        "Ah Nerede",
         "Zehra",
-        "Çapkın"
+        "Çapkın",
+        "Bursalı",
+        "Toprak"
       ]
     },
     {
@@ -22615,11 +22720,11 @@
       },
       "check": "Hababam'ın tombul ve neşeli öğrencisi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Domdom",
-        "Ali",
         "Hababam",
         "Tulum Hayri",
-        "Öğrenci"
+        "Öğrenci",
+        "Yapılı",
+        "Kaba"
       ]
     },
     {
@@ -22642,11 +22747,11 @@
       },
       "check": "Hababam'ın müzisyen öğrencisi Hayta İsmail | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Hayta İsmail",
         "Ahmet Arıman",
         "Hababam",
         "Öğrenci",
-        "Sınıf"
+        "Sınıf",
+        "Tembel"
       ]
     },
     {
@@ -22669,11 +22774,11 @@
       },
       "check": "İnek Şaban'ın hademe sandığı okul müfettişi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Müfettiş",
-        "Hüseyin Şevki Topuz",
         "Hababam",
         "Şaban",
-        "Teftiş"
+        "Teftiş",
+        "Okulları",
+        "Denetleyen"
       ]
     },
     {
@@ -22711,10 +22816,10 @@
       "check": "Köyün ortasına sınır çeken gümrük memuru | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Kemal Sunal",
-        "Mehdi",
         "Propaganda",
         "Sınır",
-        "Dikenli Tel"
+        "Dikenli Tel",
+        "Kasabasına"
       ]
     },
     {
@@ -22738,10 +22843,10 @@
       "check": "Sınır telinin öte yanında kalan can dostu köylü | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Metin Akpınar",
-        "Rahim",
         "Propaganda",
         "Mehdi",
-        "Tel"
+        "Tel",
+        "Kasabayı"
       ]
     },
     {
@@ -22765,10 +22870,10 @@
       "check": "'Gözünü seveyim Zeliha' diyen ahşap konak sahibi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Engin Alkan",
-        "Vahit Emmi",
         "Zeliha",
         "7 Numara",
-        "Ahşap Konak"
+        "Ahşap Konak",
+        "Öğrencilere"
       ]
     },
     {
@@ -22792,10 +22897,10 @@
       "check": "7 Numara'nın anaç ve sevimli ev sahibi yengesi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şebnem Sönmez",
-        "Zeliha",
         "Vahit",
         "7 Numara",
-        "Yenge"
+        "Yenge",
+        "Aşırı"
       ]
     },
     {
@@ -22819,10 +22924,10 @@
       "check": "7 Numara'nın matematik dehası köylü öğrencisi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Okan Selvi",
-        "Haydar",
         "7 Numara",
         "Matematik",
-        "Recep"
+        "Recep",
+        "Okuyan"
       ]
     },
     {
@@ -22846,10 +22951,10 @@
       "check": "7 Numara'nın obur ve güçlü köylü öğrencisi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Volkan Girgin",
-        "Recep",
         "Haydar",
         "7 Numara",
-        "Obur"
+        "Obur",
+        "Okuduğu"
       ]
     },
     {
@@ -22872,11 +22977,11 @@
       },
       "check": "7 Numara'nın tıp okuyan mantıklı ablası | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Tuba Erdem",
-        "Armağan",
         "7 Numara",
         "Kızlar",
-        "Tıp"
+        "Tıp",
+        "Evin",
+        "Mantıklı"
       ]
     },
     {
@@ -22899,11 +23004,11 @@
       },
       "check": "7 Numara'nın aşırı duygusal sulugöz kızı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Nuray Uslu",
-        "Rüya",
         "7 Numara",
         "Duygusal",
-        "Ağlayan"
+        "Ağlayan",
+        "Korkak",
+        "Kolay"
       ]
     },
     {
@@ -22926,11 +23031,11 @@
       },
       "check": "7 Numara'nın süslü ve kokoş kızı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Ayça Mutlugil",
-        "Ayten",
         "7 Numara",
         "Süslü",
-        "Kız"
+        "Kız",
+        "Bakımına",
+        "Önem"
       ]
     },
     {
@@ -22954,10 +23059,10 @@
       "check": "7 Numara'nın köylü akrabası Yusuf Güdük | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Çağlar Çorumlu",
-        "Yusuf Güdük",
         "Vahit Emmi",
         "7 Numara",
-        "Köy"
+        "Köy",
+        "Kızın"
       ]
     },
     {
@@ -22981,10 +23086,10 @@
       "check": "Asmalı Konak'a gelin gelen İstanbullu ressam | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Nurgül Yeşilçay",
-        "Bahar",
         "Seymen",
         "Asmalı Konak",
-        "Ressam"
+        "Ressam",
+        "İstanbullu"
       ]
     },
     {
@@ -23008,10 +23113,10 @@
       "check": "Asmalı Konak'ın kudretli hanımağası | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Meral Okay",
-        "Sümbül Hanım",
         "Asmalı Konak",
         "Seymen",
-        "Hanımağa"
+        "Hanımağa",
+        "Kapadokya"
       ]
     },
     {
@@ -23035,10 +23140,10 @@
       "check": "'Çocuklarım olmadan asla' diyen fedakar anne | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Sanem Çelik",
-        "Aliye",
         "Çocuklarım Olmadan Asla",
         "Sinan",
-        "Deniz"
+        "Deniz",
+        "Edirne"
       ]
     },
     {
@@ -23062,10 +23167,10 @@
       "check": "Aliye'nin çocuklarını kaçıran zengin kocası | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Halit Ergenç",
-        "Sinan",
         "Aliye",
         "Adahan",
-        "Koca"
+        "Koca",
+        "Karısını"
       ]
     },
     {
@@ -23096,10 +23201,10 @@
       "check": "Karadeniz'in hırçın tekne kaptanı laz kızı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şevval Sam",
-        "Gülbeyaz",
         "Ali Kemal",
         "Karadeniz",
-        "Tekne"
+        "Tekne",
+        "Gemide"
       ]
     },
     {
@@ -23123,10 +23228,10 @@
       "check": "Gülbeyaz'a aşık Karadenizli mert kaptan | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Nejat İşler",
-        "Ali Kemal",
         "Gülbeyaz",
         "Karadeniz",
-        "Kaptan"
+        "Kaptan",
+        "Kurnaz"
       ]
     },
     {
@@ -23150,10 +23255,10 @@
       "check": "Hırsız kıza aşık olan dürüst polis komiseri | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Timuçin Esen",
-        "Çınar",
         "Hırsız Polis",
         "Mavi",
-        "Aksak"
+        "Aksak",
+        "Araba"
       ]
     },
     {
@@ -23177,10 +23282,10 @@
       "check": "Komisere aşık olan yetenekli oto hırsızı kız | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Özlem Düvencioğlu",
-        "Mavi",
         "Hırsız Polis",
         "Çınar",
-        "Oto Hırsızı"
+        "Oto Hırsızı",
+        "Çocukluğundan"
       ]
     },
     {
@@ -23204,10 +23309,10 @@
       "check": "Oto hırsızlığı çetesini yöneten acımasız Aksak | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Uğur Yücel",
-        "Aksak",
         "Hırsız Polis",
         "Çete",
-        "Mavi"
+        "Mavi",
+        "Araba"
       ]
     },
     {
@@ -23231,10 +23336,10 @@
       "check": "Aşkı için konağı terk eden 70'ler genci | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Tuba Büyüküstün",
-        "Yurdanur",
         "Mehmet",
         "Çemberimde Gül Oya",
-        "Konak"
+        "Konak",
+        "Soylu"
       ]
     },
     {
@@ -23258,10 +23363,10 @@
       "check": "70'lerin idealist devrimci aşığı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Nuroğlu",
-        "Mehmet",
         "Yurdanur",
         "Çemberimde Gül Oya",
-        "Devrimci"
+        "Devrimci",
+        "Solcu"
       ]
     },
     {
@@ -23285,10 +23390,10 @@
       "check": "Selahattin'in aşık olduğu pavyon konsomatrisi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "İrem Sak",
-        "Tülay",
         "Selahattin",
         "Pavyon",
-        "Yalan Dünya"
+        "Yalan Dünya",
+        "Beyoğlu"
       ]
     },
     {
@@ -23312,10 +23417,10 @@
       "check": "Cihangir'e taşınan İzmirli dizi oyuncusu | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Gülse Birsel",
-        "Deniz",
         "Rıza",
         "Yalan Dünya",
-        "Cihangir"
+        "Cihangir",
+        "İzmir"
       ]
     },
     {
@@ -23339,10 +23444,10 @@
       "check": "Çocuklarına Beşiktaş üçlüsünün adını veren baba | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Rıza Akın",
-        "Tahsin",
         "Metin Ali Feyyaz",
         "Kardeş Payı",
-        "Baba"
+        "Emekli",
+        "Mühendistir"
       ]
     },
     {
@@ -23366,10 +23471,10 @@
       "check": "Mavi gözlü yaralı zengin çocuk | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Tolga Sarıtaş",
-        "Ali",
         "Mavi Göz",
         "Selin",
-        "Güneşin Kızları"
+        "Güneşin Kızları",
+        "Üvey"
       ]
     },
     {
@@ -23393,10 +23498,10 @@
       "check": "Ali'nin aşık olduğu neşeli ikiz kız | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Hande Erçel",
-        "Selin",
         "Ali",
         "Güneşin Kızları",
-        "AlSel"
+        "AlSel",
+        "İkiz"
       ]
     },
     {
@@ -23420,10 +23525,10 @@
       "check": "Uçakta tanıştığı kızın bebeğine baba olan zengin genç | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Buğra Gülsoy",
-        "Fatih",
         "Zeynep",
-        "Şekercizade",
-        "Aşk Yeniden"
+        "Aşk Yeniden",
+        "Zengin",
+        "Ailenin"
       ]
     },
     {
@@ -23447,10 +23552,10 @@
       "check": "Bebeğiyle Amerika'dan dönen çılgın Karadenizli kız | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Özge Özpirinçci",
-        "Zeynep",
         "Fatih",
         "Şevket Kaptan",
-        "Aşk Yeniden"
+        "Aşk Yeniden",
+        "Başlı"
       ]
     },
     {
@@ -23481,10 +23586,10 @@
       "check": "'Dunkof' diyen Almancı demir ustası | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Selçuk Uluergüven",
-        "Davut Usta",
         "Dunkof",
         "Bizimkiler",
-        "Almanya"
+        "Almanya",
+        "Kesin"
       ]
     },
     {
@@ -23508,10 +23613,10 @@
       "check": "Şükrü'nün kumaşçı kurnaz ağabeyi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Cihat Tamer",
-        "Şevket",
         "Şükrü",
-        "Bizimkiler",
-        "Kumaş"
+        "Kumaş",
+        "İthalat",
+        "İhracat"
       ]
     },
     {
@@ -23535,10 +23640,10 @@
       "check": "Bizimkiler dizisinin anlatan küçük oğlu | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Atılay Uluışık",
-        "Ali",
-        "Bizimkiler",
         "Şükrü",
-        "Oğul"
+        "Oğul",
+        "Dizi",
+        "Başladığında"
       ]
     },
     {
@@ -23562,10 +23667,10 @@
       "check": "Seksenler mahallesinin Gülden aşığı anlatıcısı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şoray Uzun",
-        "Ahmet",
         "Gülden",
         "Fehmi",
-        "Seksenler"
+        "Seksenler",
+        "Olayları"
       ]
     },
     {
@@ -23589,10 +23694,10 @@
       "check": "Fehmi'nin cefakar ev hanımı eşi Rukiye | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Özlem Türkad",
-        "Rukiye",
         "Fehmi",
         "Seksenler",
-        "Anne"
+        "Anne",
+        "Çocuk"
       ]
     },
     {
@@ -23616,10 +23721,10 @@
       "check": "Seksenler'in Rumeli şiveli sinirli pastacısı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Berat Yenilmez",
-        "Pastacı Sami",
-        "Sami",
         "Seksenler",
-        "Pastane"
+        "Pastane",
+        "Trakyalı",
+        "Esnaftır"
       ]
     },
     {
@@ -23643,10 +23748,10 @@
       "check": "'Pöf' diyen Almancı damat adayı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Ceyhun Fersoy",
-        "Şahin",
         "Pöf",
-        "Seksenler",
-        "Almancı"
+        "Almancı",
+        "Almanya",
+        "Türkçesi"
       ]
     },
     {
@@ -23670,10 +23775,10 @@
       "check": "Ergun Plak'ın büyük aşkı Fehmi'nin kızı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Yasemin Çonka",
-        "Nazlı",
         "Ergun Plak",
         "Fehmi",
-        "Seksenler"
+        "Ailenin",
+        "Ortanca"
       ]
     },
     {
@@ -23697,10 +23802,10 @@
       "check": "Cevahir ve Koyu Bilal'in uğruna savaştığı kız | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Zuhal Topal",
-        "Şukufe",
         "Cevahir",
         "Koyu Bilal",
-        "Geniş Aile"
+        "Geniş Aile",
+        "Mahallenin"
       ]
     },
     {
@@ -23723,11 +23828,11 @@
       },
       "check": "İşler Güçler'in eski gümrükçü üçüncü oyuncusu | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Sadi Celil Cengiz",
-        "Sadi",
         "İşler Güçler",
         "Gümrük",
-        "Ahmet"
+        "Ahmet",
+        "Oyuncu",
+        "Olmak"
       ]
     },
     {
@@ -23758,10 +23863,10 @@
       "check": "Kuzey'in kollarında can veren can dostu | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Rıza Kocaoğlu",
-        "Ali",
         "Kuzey",
         "Ferhat",
-        "Can Dostu"
+        "Can Dostu",
+        "Kahramanın"
       ]
     },
     {
@@ -23784,11 +23889,11 @@
       },
       "check": "Zengin dünürleri soymaya çalışan fırsatçı baba | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Kayhan",
         "Doğa",
         "Kıvılcım",
         "Fırsatçı",
-        "Kızılcık Şerbeti"
+        "Kızılcık Şerbeti",
+        "Para"
       ]
     },
     {
@@ -23812,10 +23917,10 @@
       "check": "Nursema'nın aşık olduğu müzisyen genç | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Serkan Tınmaz",
-        "Umut",
         "Nursema",
         "Kızılcık Şerbeti",
-        "Müzisyen"
+        "Müzisyen",
+        "Geçim"
       ]
     },
     {
@@ -23846,10 +23951,10 @@
       "check": "G.O.R.A. gezegeninin yaşlı kralı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Erdal Tosun",
-        "Amir Tocha",
         "Kral",
         "Ceku",
-        "GORA"
+        "GORA",
+        "Uzak"
       ]
     },
     {
@@ -23873,10 +23978,10 @@
       "check": "Kolpaçino'da mafyayı villaya getiren arkadaş | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Ali Tutal",
-        "Mertay",
         "Özgür",
         "Kolpaçino",
-        "Kumar"
+        "Kumar",
+        "Ekibi"
       ]
     },
     {
@@ -23914,10 +24019,10 @@
       "check": "Niyazi'yi kaçıran komik mafya Kazım | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Şevket Altuğ",
-        "Kazım",
-        "Atla Gel Şaban",
         "Niyazi",
-        "Mafya"
+        "Mafya",
+        "Yarışlarını",
+        "Oynatan"
       ]
     },
     {
@@ -23940,11 +24045,11 @@
       },
       "check": "Cemşit'e 'Baba' diyen Al Yazmalım çocuğu | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Samet",
-        "Al Yazmalım",
         "İlyas",
         "Asya",
-        "Cemşit"
+        "Cemşit",
+        "Babası",
+        "Onları"
       ]
     },
     {
@@ -23967,11 +24072,11 @@
       },
       "check": "İnek Şaban'ın aşık olduğunu sandığı edebiyat öğretmeni | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Semra Hoca",
         "Hababam",
         "Mektup",
         "Şaban",
-        "Öğretmen"
+        "Öğretmen",
+        "Okula"
       ]
     },
     {
@@ -24001,11 +24106,11 @@
       },
       "check": "Hababam Sınıfı'nın yaşlı felsefe öğretmeni | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Akil Hoca",
         "Hababam",
         "Felsefe",
         "Öğretmen",
-        "Çamlıca"
+        "Çamlıca",
+        "Okulun"
       ]
     },
     {
@@ -24043,10 +24148,10 @@
       "check": "Kibar Feyzo'nun uğruna şehre indiği aşık köylü kızı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Müjde Ar",
-        "Gülo",
         "Feyzo",
         "Başlık Parası",
-        "Maho"
+        "Maho",
+        "Köyün"
       ]
     },
     {
@@ -24069,11 +24174,11 @@
       },
       "check": "Zabıta Şakir'in Hacer'i istemeyen kibirli annesi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Şakir",
         "Anne",
         "Çöpçüler Kralı",
         "Zabıta",
-        "Hacer"
+        "Hacer",
+        "Oğlunun"
       ]
     },
     {
@@ -24097,10 +24202,10 @@
       "check": "Tosun Paşa'da iki aileyi birbirine düşüren Daver Bey'in kızı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Müjde Ar",
-        "Leyla",
-        "Tosun Paşa",
         "Daver Bey",
-        "Yeşil Vadi"
+        "Yeşil Vadi",
+        "Ailenin",
+        "Elde"
       ]
     },
     {
@@ -24151,11 +24256,11 @@
       },
       "check": "Çiçek Abbas'ın kırmızı minibüsüne kaçan aşık kız | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Nazlı",
         "Çiçek Abbas",
         "Şakir",
         "Minibüs",
-        "Gelin"
+        "Gelin",
+        "Babası"
       ]
     },
     {
@@ -24200,10 +24305,10 @@
       "check": "Şükrü Başaran'ın üniversiteli büyük kızı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Bensu Orhunöz",
-        "Bilge",
         "Şükrü",
         "Bizimkiler",
-        "Kız"
+        "Kız",
+        "Konservatuvar"
       ]
     },
     {
@@ -24227,10 +24332,10 @@
       "check": "Seksenler'de Ahmet'in Gülden için rakibi olan genç | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Vural Çelik",
-        "Niyazi",
-        "Seksenler",
         "Gülden",
-        "Ahmet"
+        "Ahmet",
+        "Tiyatroya",
+        "Gönül"
       ]
     },
     {
@@ -24254,10 +24359,10 @@
       "check": "Seksenler mahallesinin güler yüzlü bekçisi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Kemal Kuruçay",
-        "Seyfi",
-        "Seksenler",
         "Bekçi",
-        "Kahveci"
+        "Kahveci",
+        "Mahallenin",
+        "Muhtarlığını"
       ]
     },
     {
@@ -24280,11 +24385,11 @@
       },
       "check": "Seksenler mahallesinin bilge meczubu | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Basri",
-        "46'lık",
         "Seksenler",
         "Çınaraltı",
-        "Meczup"
+        "Meczup",
+        "Mahallenin",
+        "Geleceği"
       ]
     },
     {
@@ -24315,10 +24420,10 @@
       "check": "Cevahir'i babasından koruyan sevecen anne | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Mine Teber",
-        "Muazzez",
         "Cevahir",
         "Kuddusi",
-        "Geniş Aile"
+        "Geniş Aile",
+        "Kalabalık"
       ]
     },
     {
@@ -24356,10 +24461,10 @@
       "check": "Kuzey ve Güney'in hırslı annesi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Semra Dinçer",
-        "Handan",
         "Kuzey",
         "Güney",
-        "Tekinoğlu"
+        "Zenginliğe",
+        "Şatafatlı"
       ]
     },
     {
@@ -24383,10 +24488,10 @@
       "check": "Ilgaz Savcı'nın eski mafya babası dedesi | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Cezmi Baskın",
-        "Merdan",
         "Ilgaz",
         "Yargı",
-        "Dede"
+        "Eski",
+        "Kabadayı"
       ]
     },
     {
@@ -24409,11 +24514,11 @@
       },
       "check": "Fatih'in fedaisi akıncı | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Kara Murat",
         "Fatih",
         "Cüneyt Arkın",
         "Fedai",
-        "Bizans"
+        "Bizans",
+        "Çizgi"
       ]
     },
     {
@@ -24436,11 +24541,11 @@
       },
       "check": "Sadri Alışık'ın selamıyla ünlü avare karakteri",
       "taboo": [
-        "Turist",
-        "Ömer",
         "Sadri Alışık",
         "Selam",
-        "Şapka"
+        "Şapka",
+        "Kafasındaki",
+        "Yatmış"
       ]
     },
     {
@@ -24463,11 +24568,11 @@
       },
       "check": "Bu da mı gol değil diyen adam",
       "taboo": [
-        "Ofsayt",
-        "Osman",
         "Gol",
         "Hakim",
-        "Sadri Alışık"
+        "Sadri Alışık",
+        "Hayatında",
+        "Atamamış"
       ]
     },
     {
@@ -24545,11 +24650,11 @@
       },
       "check": "Düğün Dernek'in panik öğretmen karakteri | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Saffet",
-        "Öğretmen",
         "Düğün Dernek",
         "Sivas",
-        "Barış Yıldız"
+        "Barış Yıldız",
+        "Köyde",
+        "Görev"
       ]
     },
     {
@@ -24572,11 +24677,11 @@
       },
       "check": "Düğün Dernek'in otel müdürü Yılmaz | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Yılmaz",
         "Otel",
         "Düğün Dernek",
         "Şinasi Yurtsever",
-        "Sivas"
+        "Sivas",
+        "Sahte"
       ]
     },
     {
@@ -24599,11 +24704,11 @@
       },
       "check": "Hokkabaz'ın emekli subay babası Sait | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Sait",
         "Hokkabaz",
         "Mazhar Alanson",
         "Baba",
-        "Bando"
+        "Bando",
+        "Kıbrıs"
       ]
     },
     {
@@ -24626,11 +24731,11 @@
       },
       "check": "Kolpaçino'nun oto galericisi Şahin | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Şahin",
         "Galeri",
         "Kolpaçino",
         "Serkan Şengül",
-        "Özgür"
+        "Özgür",
+        "Ekibin"
       ]
     },
     {
@@ -24660,11 +24765,11 @@
       },
       "check": "Hükümet Kadın'ın belediye başkanı Veysel | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Aziz Veysel",
         "Hükümet Kadın",
         "Ercan Kesal",
         "Belediye",
-        "Xate"
+        "Xate",
+        "Midyat"
       ]
     },
     {
@@ -24687,11 +24792,11 @@
       },
       "check": "Gönül Yarası'nın taksici emekli öğretmeni | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Nazım",
         "Gönül Yarası",
         "Şener Şen",
         "Öğretmen",
-        "Taksi"
+        "Taksi",
+        "Anadolu"
       ]
     },
     {
@@ -24714,11 +24819,11 @@
       },
       "check": "Gönül Yarası'nın pavyon şarkıcısı Dünya | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Dünya",
         "Gönül Yarası",
         "Meltem Cumbul",
         "Pavyon",
-        "Şarkıcı"
+        "Şarkıcı",
+        "Pavyonda"
       ]
     },
     {
@@ -24748,11 +24853,11 @@
       },
       "check": "Cilalı İbo boyacı halk kahramanı",
       "taboo": [
-        "Cilalı İbo",
         "Feridun Karakaya",
         "Boyacı",
         "Ayakkabı",
-        "Cilala"
+        "Cilala",
+        "Sokaklarda"
       ]
     },
     {
@@ -24775,11 +24880,11 @@
       },
       "check": "Vahi Öz'ün canlandırdığı Horoz Nuri",
       "taboo": [
-        "Horoz Nuri",
         "Vahi Öz",
         "Mualla Sürer",
         "Kasket",
-        "Yeşilçam"
+        "Yeşilçam",
+        "Kasketi"
       ]
     },
     {
@@ -24802,11 +24907,11 @@
       },
       "check": "Tarkan'ın Viking düşmanı Kostok | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Kostok",
         "Tarkan",
         "Bilal İnci",
         "Viking",
-        "Ahtapot"
+        "Ahtapot",
+        "Vahşi"
       ]
     },
     {
@@ -24829,11 +24934,11 @@
       },
       "check": "Cüneyt Arkın'ın canlandırdığı Malkoçoğlu",
       "taboo": [
-        "Malkoçoğlu",
         "Cüneyt Arkın",
         "Akıncı",
         "Ok",
-        "Osmanlı"
+        "Osmanlı",
+        "Ordusunun"
       ]
     },
     {
@@ -24856,11 +24961,11 @@
       },
       "check": "Düğün Dernek'in Çeto karakteri | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Çetin",
         "Çeto",
-        "Düğün Dernek",
         "Murat Cemcir",
-        "Sivas"
+        "Sivas",
+        "Köydeki",
+        "Kutlama"
       ]
     },
     {
@@ -24883,11 +24988,11 @@
       },
       "check": "Tarkan Viking Kanı filmindeki Wang Yu | Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
-        "Wang Yu",
         "Tarkan",
         "Viking",
         "Çinli",
-        "Ahtapot"
+        "Ahtapot",
+        "İmparatorunun"
       ]
     },
     {
