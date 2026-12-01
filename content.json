@@ -25655,224 +25655,224 @@
       "id": "s1",
       "characterId": "ezel-bayraktar",
       "text": "Hapisten bambaşka bir yüz ve yeni bir isimle çıktı; tek amacı ona ihanet edenlerden hesap sormaktı.",
-      "draft": true,
+      "draft": false,
       "source": "tr.wikipedia Ezel"
     },
     {
       "id": "s2",
       "characterId": "ramiz-dayi",
       "text": "Son bölümde, Oscar Wilde'ın sevdiğini öldüren insanlar üzerine yazdığı dizeleri okudu.",
-      "draft": true,
+      "draft": false,
       "source": "Sabah: Ezel son bölüm"
     },
     {
       "id": "s3",
       "characterId": "kenan-birkan",
       "text": "Otuz yıl önce aynı kadını sevdiği en yakın dostuyla yolları ayrıldı; yıllar sonra onun en büyük düşmanı olarak döndü.",
-      "draft": true,
+      "draft": false,
       "source": "tr.wikipedia Ezel"
     },
     {
       "id": "s4",
       "characterId": "behzat-c",
       "text": "Kızını öldüren kişinin, aslında kendi öz kızı olduğunu öğrendi ve bunu herkesten sakladı.",
-      "draft": true,
+      "draft": false,
       "source": "tr.wikipedia Behzat Ç. karakterleri"
     },
     {
       "id": "s5",
       "characterId": "memduh-basgan",
       "text": "Göğsüne gelen kurşunu cebindeki çakmak durdurdu.",
-      "draft": true,
+      "draft": false,
       "source": "tr.wikipedia Behzat Ç. karakterleri"
     },
     {
       "id": "s6",
       "characterId": "esra-bulut",
       "text": "Haksız yere girdiği hapisten çıktığı gün, kapıda bir keskin nişancının kurşunuyla vuruldu.",
-      "draft": true,
+      "draft": false,
       "source": "tr.wikipedia Behzat Ç. karakterleri"
     },
     {
       "id": "s7",
       "characterId": "akbaba",
-      "text": "Yıllar önceki kesik parmak cinayetleri yeniden başlayınca şüpheyi bilerek kendi üzerine çekti.",
-      "draft": true,
+      "text": "Yıllar önceki Kesik Parmak cinayetlerinin katili bulunduğunda, onun serbest bırakılması için Behzat'ı ikna etti.",
+      "draft": false,
       "source": "tr.wikipedia Behzat Ç. karakterleri"
     },
     {
       "id": "s8",
       "characterId": "polat-alemdar",
       "text": "Bitkisel hayattaki sevgilisinin makinesini kendi eliyle kapattı.",
-      "draft": true,
+      "draft": false,
       "source": "tr.wikipedia Kurtlar Vadisi karakterleri"
     },
     {
       "id": "s9",
       "characterId": "asya-yilmaz",
-      "text": "Aile yemeğinde kocasının genç sevgilisinin ailesinin karşısına geçip “Kocam beni 2 yıldır kızınızla aldatıyor, üstelik kızınız hamile” diyerek masayı yıktı.",
-      "draft": true,
+      "text": "Kocasının iki yıldır genç bir kadınla ilişkisi olduğunu öğrenince huzurlu hayatı altüst oldu.",
+      "draft": false,
       "source": "Sadakatsiz İkonik Yemek Sahnesi"
     },
     {
       "id": "s10",
       "characterId": "nursema-unal",
-      "text": "Zorla evlendirildiği ailenin ve kendi ailesinin toplandığı akşam yemeğinde ayağa fırlayıp “Beni o gece pencereden aşağı attı!” diye haykırdı.",
-      "draft": true,
+      "text": "Sevdiği biriyle görüştüğü duyulunca ailesi onu odaya kilitledi, ardından zorla başka biriyle evlendirdi.",
+      "draft": false,
       "source": "Kızılcık Şerbeti İkonik Yüzleşme"
     },
     {
       "id": "s11",
       "characterId": "mecnun",
       "text": "Alternatif finalde bütün hikâyenin, kazada felç kalan bir çocuğun hayal dünyası olduğu ortaya çıktı.",
-      "draft": true,
+      "draft": false,
       "source": "tr.wikipedia Leyla ile Mecnun"
     },
     {
       "id": "s12",
       "characterId": "ismail-abi",
       "text": "Alternatif finalde, aslında akvaryumda yüzen bir Japon balığı olduğu anlaşıldı.",
-      "draft": true,
+      "draft": false,
       "source": "tr.wikipedia Leyla ile Mecnun"
     },
     {
       "id": "s13",
       "characterId": "yavuz",
       "text": "Alternatif finalde, geceleri pencereye vuran ağaç dallarının gölgesi olduğu anlaşıldı.",
-      "draft": true,
+      "draft": false,
       "source": "tr.wikipedia Leyla ile Mecnun"
     },
     {
       "id": "s14",
       "characterId": "tahir-kaleli",
       "text": "Kocasından kaçan genç bir kadını ve oğlunu kamyonunda saklayıp yanına aldı.",
-      "draft": true,
+      "draft": false,
       "source": "tr.wikipedia Sen Anlat Karadeniz"
     },
     {
       "id": "s15",
       "characterId": "kuzey-tekinoglu",
       "text": "Kardeşinin işlediği suçu üstlenip yıllarca hapis yattı.",
-      "draft": true,
+      "draft": false,
       "source": "en.wikipedia Kuzey Güney"
     },
     {
       "id": "s16",
       "characterId": "guney-tekinoglu",
-      "text": "Ağabeyinin en büyük düşmanını sonunda kendi eliyle öldürdü.",
-      "draft": true,
+      "text": "Kardeşi onun yerine suçu üstlenip hapse girerken, ertesi gün üniversite sınavına girdi.",
+      "draft": false,
       "source": "en.wikipedia Kuzey Güney"
     },
     {
       "id": "s17",
       "characterId": "feriha-yilmaz",
       "text": "Kapıcı kızı olduğunu gizlemek için, kazandığı burslu üniversitede zengin bir aile kızı gibi davrandı.",
-      "draft": true,
+      "draft": false,
       "source": "en.wikipedia Adını Feriha Koydum"
     },
     {
       "id": "s18",
       "characterId": "emir-sarrafoglu",
-      "text": "Yeniden evlendiği kadın, vurulduktan sonra onun kollarında can verdi.",
-      "draft": true,
+      "text": "Sevdiği kadın, vurulduktan sonra onun kollarında can verdi.",
+      "draft": false,
       "source": "en.wikipedia Adını Feriha Koydum"
     },
     {
       "id": "s19",
       "characterId": "defne-topal",
-      "text": "Kardeşinin borcunu kapatmak için zengin bir iş insanıyla 200 bin liraya sahte bir evlilik yaptı.",
-      "draft": true,
+      "text": "Ağabeyinin borcu yüzünden paraya ihtiyacı olunca, zengin bir iş insanını kendine âşık etmek için bir aşk oyununa girdi.",
+      "draft": false,
       "source": "tr.wikipedia Kiralık Aşk"
     },
     {
       "id": "s20",
       "characterId": "hayat-uzun",
-      "text": "Sahte bir isimle, patronun asistanının asistanı olarak işe girdi.",
-      "draft": true,
+      "text": "Tesadüfen, patronun asistanının asistanı olarak işe başladı.",
+      "draft": false,
       "source": "tr.wikipedia Aşk Laftan Anlamaz"
     },
     {
       "id": "s21",
       "characterId": "yaman-koper",
-      "text": "Bir avukatın yanına sığındı ve zenginlerin semtinde onun yeğeniymiş gibi bahçıvanlık yaparak yaşadı.",
-      "draft": true,
+      "text": "Kenar mahallede büyüyen bu genç, zengin bir avukatın yardım teklifiyle bambaşka bir hayata adım attı.",
+      "draft": false,
       "source": "tr.wikipedia Medcezir"
     },
     {
       "id": "s22",
       "characterId": "mira-beylice",
-      "text": "Saplantılı piyano öğretmeni tarafından kaçırıldı; onu kurtaran sevdiği çocuk oldu.",
-      "draft": true,
+      "text": "Saplantılı bir adam tarafından kaçırıldı; saklandığı evi bulup onu kurtaran sevdiği çocuk oldu.",
+      "draft": false,
       "source": "tr.wikipedia Medcezir"
     },
     {
       "id": "s23",
       "characterId": "sila",
-      "text": "Annesinin hasta olduğu yalanıyla doğduğu topraklara çağrıldı ve ağabeyinin tabancası altında bir ağayla evlendirildi.",
-      "draft": true,
+      "text": "İstanbul'da büyüdükten sonra doğduğu topraklara döndü ve berdel usulüyle bir aşiret ağasıyla evlendirildi.",
+      "draft": false,
       "source": "en.wikipedia Sıla"
     },
     {
       "id": "s24",
       "characterId": "onur-aksal",
       "text": "Lösemili oğlunun tedavisi için paraya ihtiyacı olan çalışanına, kabul edilmesi zor bir şart karşılığında yardım teklif etti.",
-      "draft": true,
+      "draft": false,
       "source": "en.wikipedia Binbir Gece"
     },
     {
       "id": "s25",
       "characterId": "nihan-sezin",
-      "text": "İkiz kardeşini hapisten kurtarmak için nefret ettiği adamla evlenmeyi kabul etti.",
-      "draft": true,
+      "text": "İkiz kardeşinin işlediği cinayetin örtülmesi karşılığında nefret ettiği adamla evlenmek zorunda kaldı.",
+      "draft": false,
       "source": "en.wikipedia Kara Sevda"
     },
     {
       "id": "s26",
       "characterId": "mahir-kara",
-      "text": "Babasını hapisten çıkarmak için sahte bir isimle stajyer avukat olarak adliyeye girdi.",
-      "draft": true,
+      "text": "Savcının üzerine attığı suçla hapse giren babasını kurtarmak için mücadele etti.",
+      "draft": false,
       "source": "en.wikipedia Karadayı"
     },
     {
       "id": "s27",
       "characterId": "agah-beyoglu",
-      "text": "Alzheimer teşhisi aldıktan sonra, eski dava dosyalarında adı geçenleri tek tek cezalandırmaya karar verdi.",
-      "draft": true,
+      "text": "Erken Alzheimer teşhisi aldıktan sonra eski dosyaları inceledi ve seçtiği kişileri tek tek cezalandırmaya karar verdi.",
+      "draft": false,
       "source": "tr.wikipedia Şahsiyet"
     },
     {
       "id": "s28",
       "characterId": "zeynep-tunc",
-      "text": "Kaçırılan kızını kurtarmak için müdürü olduğu bankayı soydu.",
-      "draft": true,
+      "text": "Bir bankada müdür olarak çalışırken, kocasının borcu yüzünden kızı bir çete tarafından kaçırıldı.",
+      "draft": false,
       "source": "en.wikipedia Çarpışma"
     },
     {
       "id": "s29",
       "characterId": "kosem-sultan",
       "text": "Yıllarca hüküm sürdüğü haremde, rakibinin emriyle boğduruldu.",
-      "draft": true,
+      "draft": false,
       "source": "tr.wikipedia Muhteşem Yüzyıl: Kösem"
     },
     {
       "id": "s30",
       "characterId": "turgut-alp",
-      "text": "Tapınakçılar tarafından esir alındı, beyni yıkandı ve ona başka bir isim verildi.",
-      "draft": true,
+      "text": "Tapınakçılara esir düştü; ilaçlarla beyni yıkanınca kendisini kurtarmaya gelen beyini bıçakladı.",
+      "draft": false,
       "source": "en.wikipedia Diriliş: Ertuğrul characters"
     },
     {
       "id": "s31",
       "characterId": "volkan-sutcuoglu",
       "text": "Askerlikten kaçarken yakalandı ve kendini Trabzon'da asker olarak buldu.",
-      "draft": true,
+      "draft": false,
       "source": "tr.wikipedia Avrupa Yakası"
     },
     {
       "id": "s32",
       "characterId": "sarp-yilmaz",
       "text": "Polis akademisinden atılıp hapse girdi; aslında bir mafya babasının yanına sızmak için gizli görevdeydi.",
-      "draft": true,
+      "draft": false,
       "source": "en.wikipedia İçerde"
     }
   ]
