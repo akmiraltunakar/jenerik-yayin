@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "series": [
     {
       "id": "ezel",
@@ -4210,11 +4210,11 @@
         "cete": false
       },
       "clues": [
+        "Hikâyenin yan karakterlerinden biridir; kadın bir karakterdir.",
         "Çalışılan derginin yarısına sahip zengin bir ailenin kızıdır.",
         "Hikâyeye beşinci sezonda katıldı.",
         "Amerika'dan dönen bir adamla ilişki yaşadı.",
-        "Sacit'in sevgilisidir; Osman onun kuzenidir.",
-        "Onu oynayan oyuncu son sezonda halasını da canlandırdı."
+        "Sacit'in sevgilisidir; Osman onun kuzenidir."
       ],
       "check": "Kaynak: tr.wikipedia Avrupa Yakası (dizi)",
       "taboo": [
@@ -6512,9 +6512,9 @@
         "cete": false
       },
       "clues": [
+        "Hikâyenin başrollerinden biridir; kadın bir karakterdir.",
         "Ayrılığın eşiğindeki bir evliliğin kadın tarafıdır.",
         "Eşiyle bir iş için Amerika'ya gitti.",
-        "Rolü bir dönem başka bir oyuncuya geçti.",
         "Haluk'un eşidir.",
         "Haluk'un 'Taş fırın erkeğisin sen!' diyerek sürekli tartıştığı modern, kariyer sahibi eşidir."
       ],
@@ -6593,9 +6593,9 @@
         "cete": false
       },
       "clues": [
+        "Hikâyenin yan karakterlerinden biridir; erkek bir karakterdir.",
         "Oğlunu en yakın arkadaşının desteğiyle büyüttü.",
         "Lakabının başında İngilizce bir kelime vardır.",
-        "Oyuncusu aynı dönemde bir polis dizisinde de oynuyordu.",
         "Haluk'un en yakın arkadaşıdır.",
         "Oğlu Orçun'dur; lakabı Light'tır."
       ],
@@ -11304,7 +11304,7 @@
         "Babası da bir müzisyendir; düğünlerde zurna çalar.",
         "Sevdiği kızla aileleri arasında dört göbektir süren bir düşmanlık vardır.",
         "Sultan'la evlenir; babası Yunus'tur.",
-        "Alişan canlandırdı; finalde Almanya'ya gider."
+        "Finalde Almanya'ya gider."
       ],
       "attrs": {
         "kadin": false,
@@ -11317,8 +11317,8 @@
         "Klarnet",
         "Sultan",
         "Pembe",
-        "Alişan",
-        "Düğün"
+        "Düğün",
+        "Cennet Mahallesi"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -11522,11 +11522,11 @@
       "name": "Kerem Sayer",
       "seriesId": "gunesi-beklerken",
       "clues": [
+        "Hikâyenin başrollerinden biridir; erkek bir karakterdir.",
         "Okul sahibinin kibirli ve yakışıklı oğludur.",
         "Burslu yeni bir öğrenciyi okuldan kaçırmak için her şeyi dener.",
         "Zamanla zorbalık ettiği kızdan etkilenmeye başlar.",
-        "Barış'ın yakın arkadaşıdır; Melis ona aşıktır.",
-        "Oyuncusuyla aynı adı taşır."
+        "Barış'ın yakın arkadaşıdır; Melis ona aşıktır."
       ],
       "attrs": {
         "kadin": false,
@@ -12044,7 +12044,7 @@
         "Komşularının evliliğinin sahte olduğunu kanıtlamaya çalışır.",
         "Sonunda Siirt'e tayin edilir.",
         "Kemal ile Cazibe'nin peşindedir; bir bölümde Adanalı'yı yardıma çağırır.",
-        "Oyuncusuyla aynı ilk adı taşır; eşi Manidar'dır."
+        "Eşi Manidar'dır."
       ],
       "attrs": {
         "kadin": false,
@@ -12289,9 +12289,9 @@
       "seriesId": "ayrilsak-da-beraberiz",
       "clues": [
         "Hikâyenin başrollerinden biridir; kadın bir karakterdir.",
+        "Yer aldığı yapım 1999–2004 yıllarına aittir.",
         "Mimar olarak çalışan bir kadındır.",
         "Eski kocasıyla boşandıktan sonra aynı evi paylaşır.",
-        "İlk sezonlarda onu başka bir oyuncu canlandırdı.",
         "Teoman'ın eski eşidir."
       ],
       "attrs": {
@@ -14140,7 +14140,7 @@
         "Karşı komşusu olan kızla sevgilidir.",
         "Sonunda hukuk fakültesini kazanır.",
         "Afet Öğretmen'in kardeşidir; sevgilisi Rüya'dır.",
-        "Oyuncusuyla aynı ilk adı taşır; lise müdürüne yapılan şaka yüzünden sınıfta kalır."
+        "Lise müdürüne yapılan şaka yüzünden sınıfta kalır."
       ],
       "attrs": {
         "kadin": false,
@@ -14305,11 +14305,11 @@
       "name": "Levent Atahanlı",
       "seriesId": "doktorlar",
       "clues": [
+        "Hikâyenin başrollerinden biridir; erkek bir karakterdir.",
         "Başarılı, yakışıklı ve biraz gizemli bir beyin cerrahıdır.",
         "Hastanenin başhekimliği ona emanet edilir.",
         "Bir kalp cerrahıyla büyük bir rekabet içindedir.",
-        "Ela ile evlenir; en büyük rakibi Suat'tır.",
-        "Kutsi canlandırdı."
+        "Ela ile evlenir; en büyük rakibi Suat'tır."
       ],
       "attrs": {
         "kadin": false,
@@ -16189,9 +16189,9 @@
       "seriesId": "tatli-hayat",
       "clues": [
         "Hikâyenin başrollerinden biridir; kadın bir karakterdir.",
+        "Yer aldığı yapım 2001–2004 yıllarına aittir.",
         "Türk-Rum bir çiftin kızıdır.",
         "Zengin bir ailenin üst katında oturur.",
-        "İlk bölümlerde onu başka bir oyuncu canlandırdı.",
         "Yorgo ile Feraye'nin kızıdır."
       ],
       "attrs": {
@@ -16739,7 +16739,7 @@
         "Ailesi ona 'İfo' diye seslenir.",
         "Kocasıyla kavga edince kız kardeşinin yanına taşınır.",
         "Tahsin'in eşi, Aslı ile Volkan'ın annesidir.",
-        "Hümeyra canlandırdı; kız kardeşleri Mefaret ve Afet'tir."
+        "Kız kardeşleri Mefaret ve Afet'tir."
       ],
       "attrs": {
         "kadin": true,
@@ -16888,7 +16888,7 @@
         "'Hop!' deyip gelenleri içeri almaz.",
         "Bir dönem uzaylı bir kadınla evli kalır.",
         "Gotik Leyla, Mecnun'u nikâh masasında bırakıp onunla kaçar.",
-        "Onu canlandıran oyuncu da aynı adı taşır; eşi Zekiye'dir."
+        "Eşi Zekiye'dir."
       ],
       "attrs": {
         "kadin": false,
@@ -17195,11 +17195,11 @@
       "name": "Cahit Kaya",
       "seriesId": "kurtlar-vadisi",
       "clues": [
+        "Hikâyenin yan karakterlerinden biridir; erkek bir karakterdir ve yeraltı dünyasıyla bağı vardır.",
         "Kahramanın ekibine sonradan katılan, sessiz ve sadık bir adamdır.",
         "Gizli bir tarikat örgütünün içine sızar.",
         "Bir adadaki gizli mahkemede patlatılan bombada rolü vardır.",
-        "Polat Alemdar'ın adamıdır; Safiye Karahanlı ile evlenir.",
-        "Onu canlandıran oyuncuyla aynı ilk adı taşır."
+        "Polat Alemdar'ın adamıdır; Safiye Karahanlı ile evlenir."
       ],
       "attrs": {
         "kadin": false,
@@ -19928,7 +19928,7 @@
       "name": "Serhan Mermer",
       "seriesId": "olumlu-dunya",
       "clues": [],
-      "check": "Ölümlü Dünya'da Sarp Apak'ın oynadığı aşçı tetikçi Serhan"
+      "check": "Ölümlü Dünya'da aşçı tetikçi Serhan"
     },
     {
       "id": "zafer-mermer",
@@ -19942,7 +19942,7 @@
       "name": "Gazanfer Mermer",
       "seriesId": "olumlu-dunya",
       "clues": [],
-      "check": "Ölümlü Dünya'da Ahmet Mümtaz Taylan'ın oynadığı Gazanfer Baba"
+      "check": "Ölümlü Dünya'da Gazanfer Baba"
     },
     {
       "id": "ilhami-olumlu-dunya",
@@ -20789,11 +20789,11 @@
       },
       "check": "Sadık kurduyla savaşan Hun savaşçısı",
       "taboo": [
-        "Kartal Tibet",
         "Kurt",
         "Atıl",
         "Hun",
-        "Bozkır"
+        "Bozkır",
+        "Yeşilçam"
       ]
     },
     {
@@ -22146,7 +22146,7 @@
         "kanun": true,
         "cete": false
       },
-      "check": "Kaynak: tr.wikipedia Kurtlar Vadisi karakterleri listesi (Altan Akışık; bastonlu, helikopter denize düşer). Tekerlekli sandalye notu yanlıştı, 2026-11-23 düzeltildi",
+      "check": "Kaynak: tr.wikipedia Kurtlar Vadisi karakterleri listesi. Tekerlekli sandalye notu yanlıştı, 2026-11-23 düzeltildi",
       "taboo": [
         "Aslanım",
         "Derin Devlet",
@@ -22320,7 +22320,7 @@
         "Babası öldürülünce mirası için yeraltı dünyasına girer.",
         "Babasının katilini bilmeden yanında gezdirir.",
         "Katili Muhtar'ın tuzaklarından saflığı sayesinde kurtulur.",
-        "Oyuncusuyla aynı adı taşır; film 1976 yapımıdır."
+        "Film 1976 yapımıdır."
       ],
       "attrs": {
         "kadin": false,
@@ -22513,8 +22513,8 @@
       "seriesId": "ask-101",
       "clues": [
         "Hikâyenin başrollerinden biridir; erkek bir karakterdir.",
+        "Yer aldığı yapım 2020–2021 yıllarına aittir.",
         "Okulda başı belada olan dört arkadaştan biridir.",
-        "Yetişkinliğini başka bir oyuncu canlandırır.",
         "Dizi yayımlanmadan önce bu karakter hakkındaki iddialar tartışma yarattı.",
         "Sinan, Kerem ve Eda'nın arkadaşıdır."
       ],
@@ -22932,11 +22932,11 @@
       "name": "Armağan Erdem",
       "seriesId": "7-numara",
       "clues": [
+        "Hikâyenin başrollerinden biridir; kadın bir karakterdir.",
         "Evin en mantıklı düşünen öğrencisidir; çevre mühendisliği okur.",
         "Bursalıdır; uzun cümlelerle konuşur.",
         "Anne babasını erken kaybetmiş, amcaları tarafından büyütülmüştür.",
-        "Haydar ile birbirlerine aşık olurlar.",
-        "Oyuncusuyla aynı soyadını taşır."
+        "Haydar ile birbirlerine aşık olurlar."
       ],
       "attrs": {
         "kadin": true,
@@ -22963,7 +22963,7 @@
         "Türk filmlerine bayılır; çabuk aşık olur.",
         "Bir stajyer doktorla çıkar.",
         "Armağan'ın ev arkadaşıdır; uzun süren ilişkisini Evren'le yaşar.",
-        "İzmirlidir; oyuncusuyla aynı soyadını taşır."
+        "İzmirlidir."
       ],
       "attrs": {
         "kadin": true,
@@ -22990,7 +22990,7 @@
         "Asker emeklisi bir babanın kızıdır; Ankaralıdır.",
         "Evdeki pinti öğrenciyle sürekli kavga eder.",
         "Recep ile anlaşamaz, Rüya ile iyi anlaşır.",
-        "Çevre mühendisliği okur; oyuncusuyla aynı soyadını taşır."
+        "Çevre mühendisliği okur."
       ],
       "attrs": {
         "kadin": true,
@@ -23291,9 +23291,9 @@
       "seriesId": "cemberimde-gul-oya",
       "clues": [
         "Hikâyenin başrollerinden biridir; kadın bir karakterdir.",
+        "Yer aldığı yapım 2004–2005 yıllarına aittir.",
         "Soylu bir ailenin kızıdır.",
         "Üniversitedeyken tanıştığı solcu bir gençle ailesine rağmen evlenir.",
-        "Gençliğini başka bir oyuncu canlandırır.",
         "Mehmet'in eşi, Feriha'nın annesidir."
       ],
       "attrs": {
@@ -24003,7 +24003,7 @@
         "Öğrencileri onu bir şairin anma günü bahanesiyle mezarlığa götürüp maça kaçar.",
         "Sınav kağıtlarına aşk mektupları yazılan öğretmendir.",
         "İnek Şaban ona aşıktır.",
-        "Oyuncusuyla aynı ilk adı taşır; yalnızca serinin ikinci filminde yer alır."
+        "Yalnızca serinin ikinci filminde yer alır."
       ],
       "attrs": {
         "kadin": true,
@@ -24037,7 +24037,7 @@
         "Gözleri iyi görmediği için öğrencilerin oyunlarına sık sık kanar.",
         "Gerçek bir denetçiyi sahtekâr sanıp dersten kovunca işinden olur.",
         "Milli Eğitim Bakanı'nın eski öğretmeni olduğu anlaşılınca okula geri alınır.",
-        "Oyuncusuyla aynı ilk adı taşır; serinin ilk filminde başka bir adla görünür."
+        "Serinin ilk filminde başka bir adla görünür."
       ],
       "attrs": {
         "kadin": false,
@@ -24472,7 +24472,7 @@
         "Yolu kimi zaman Almanya'ya, kimi zaman İspanya'ya, hatta uzay gemisiyle uzaya düşer.",
         "Hayatı hep avarelik, talih kuşu arayışı ve iyi niyetli sakarlıklarla geçer.",
         "Asker selamını ters ve çapraz vererek selamlamasıyla meşhurdur.",
-        "Sadri Alışık'ın Türk sinemasına armağan ettiği en unutulmaz tiplemedir."
+        "Türk sinemasının en unutulmaz tiplemelerinden biridir."
       ],
       "attrs": {
         "kadin": false,
@@ -24481,13 +24481,13 @@
         "kanun": false,
         "cete": false
       },
-      "check": "Sadri Alışık'ın selamıyla ünlü avare karakteri",
+      "check": "avare karakteri",
       "taboo": [
-        "Sadri Alışık",
         "Selam",
         "Şapka",
         "Kafa",
-        "Selam Duruşu"
+        "Selam Duruşu",
+        "Yeşilçam"
       ]
     },
     {
@@ -24498,7 +24498,7 @@
         "Hayatında bir kez bile gol atamamış, kaderin hep ofsaytına yakalanmış talihsiz bir adamdır.",
         "Mahkemedeki savunmasında sarf ettiği sözler Türk sinemasının en dokunaklı tiradıdır.",
         "'Bu da mı gol değil be hakim bey?' feryadıyla tüm Türkiye'yi ağlatmıştır.",
-        "Sadri Alışık'ın 1965 yapımı bir filminde hayat verdiği melankolik efsanedir.",
+        "1965 yapımı bir filmin melankolik kahramanıdır.",
         "Kaybedenlerin ama hep dürüst kalanların simgesidir."
       ],
       "attrs": {
@@ -24512,9 +24512,9 @@
       "taboo": [
         "Gol",
         "Hakim",
-        "Sadri Alışık",
         "Hayat",
-        "Şaka ile Karışık"
+        "Şaka ile Karışık",
+        "Yeşilçam"
       ]
     },
     {
@@ -24781,7 +24781,7 @@
       "seriesId": "cilali-ibo-serisi",
       "clues": [
         "Sokaklarda ayakkabı boyacılığı yapan, saf ama aşırı sevimli bir İstanbul delikanlısıdır.",
-        "Feridun Karakaya'nın yarattığı ve onlarca Yeşilçam filminde oynadığı fenomen tiplemedir.",
+        "Onlarca Yeşilçam filminde görülen fenomen bir tiplemedir.",
         "Önüne çıkan engelleri şansı ve temiz yüreğiyle aşan halk kahramanıdır.",
         "'Cilala bakiiim!' lafıyla hafızalara kazınan boyacı figürüdür.",
         "Türk sinemasının komedi klasiklerinde kendi serisine sahip olan efsane karakterdir."
@@ -24795,11 +24795,11 @@
       },
       "check": "Cilalı İbo boyacı halk kahramanı",
       "taboo": [
-        "Feridun Karakaya",
         "Boyacı",
         "Ayakkabı",
         "Cilala",
-        "Sokak"
+        "Sokak",
+        "Yeşilçam"
       ]
     },
     {
@@ -24808,8 +24808,8 @@
       "seriesId": "horoz-nuri-serisi",
       "clues": [
         "Kasketi, asabi çıkışları ve kendine has mimikleriyle Yeşilçam komedilerinin değişmez yüzüdür.",
-        "Vahi Öz'ün unutulmaz oyunculuğuyla hayat verdiği kayınpeder / baba figürüdür.",
-        "Mualla Sürer ile birlikte oynadığı didişmeli karı-koca filmleri gişe rekorları kırmıştır.",
+        "Yeşilçam komedilerinin kayınpeder ve baba figürüdür.",
+        "Didişmeli karı-koca filmleriyle tanınır.",
         "Kızını zengin damada vermek için çırpınan ama hep faka basan uyanık adamdır.",
         "Eski Türk sinemasında kabadayı tavırlı komik aile büyüğüdür."
       ],
@@ -24820,13 +24820,13 @@
         "kanun": false,
         "cete": false
       },
-      "check": "Vahi Öz'ün canlandırdığı Horoz Nuri",
+      "check": "Horoz Nuri",
       "taboo": [
-        "Vahi Öz",
-        "Mualla Sürer",
         "Kasket",
         "Yeşilçam",
-        "Kayınpeder"
+        "Kayınpeder",
+        "Tipleme",
+        "Film"
       ]
     },
     {
@@ -24874,7 +24874,7 @@
         "kanun": true,
         "cete": false
       },
-      "check": "Cüneyt Arkın'ın canlandırdığı Malkoçoğlu",
+      "check": "Malkoçoğlu",
       "taboo": [
         "Akıncı",
         "Ok",
@@ -24942,7 +24942,7 @@
       "name": "Serbest Mermer",
       "seriesId": "olumlu-dunya",
       "clues": [],
-      "check": "Ölümlü Dünya'da Feyyaz Yiğit'in oynadığı Serbest"
+      "check": "Ölümlü Dünya'da Serbest"
     },
     {
       "id": "oktay-mermer",
