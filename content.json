@@ -1541,6 +1541,30 @@
       }
     },
     {
+      "id": "saka-ile-karisik",
+      "title": "Şaka ile Karışık",
+      "years": "1965",
+      "channel": "Sinema",
+      "badge": "Film",
+      "attrs": {
+        "tarih": false,
+        "komedi": true,
+        "yeni": false
+      }
+    },
+    {
+      "id": "malkocoglu-serisi",
+      "title": "Malkoçoğlu Serisi",
+      "years": "1966-1972",
+      "channel": "Sinema",
+      "badge": "Film",
+      "attrs": {
+        "tarih": true,
+        "komedi": false,
+        "yeni": false
+      }
+    },
+    {
       "id": "arog",
       "title": "A.R.O.G",
       "years": "2008",
@@ -1929,7 +1953,7 @@
         "Dövme",
         "Sena",
         "Gitar",
-        "Ailesinin"
+        "Aile"
       ]
     },
     {
@@ -1981,7 +2005,7 @@
         "Ulaş Tuna Astepe",
         "Yiğit",
         "Karadeniz",
-        "Gözü"
+        "Göz"
       ]
     },
     {
@@ -2033,7 +2057,7 @@
         "Kanuni",
         "Saray",
         "Entrika",
-        "Doğduğu"
+        "Muhteşem Yüzyıl"
       ]
     },
     {
@@ -2346,7 +2370,7 @@
         "Kayı",
         "Oba",
         "Süleyman Şah",
-        "Obasının"
+        "Diriliş: Ertuğrul"
       ]
     },
     {
@@ -2450,7 +2474,7 @@
         "Rüstem Paşa",
         "Güneş ve Ay",
         "Hürrem",
-        "Padişahın"
+        "Padişah"
       ]
     },
     {
@@ -2528,7 +2552,7 @@
         "Harem",
         "Hürrem",
         "Kahve",
-        "Haremin"
+        "Muhteşem Yüzyıl"
       ]
     },
     {
@@ -2692,7 +2716,7 @@
     },
     {
       "id": "mukadder",
-      "name": "Mukadder",
+      "name": "Mukaddes",
       "seriesId": "fatmagulun-sucu-ne",
       "clues": [
         "Kocasının ailesini demir yumrukla idare eden bir yenge.",
@@ -3187,7 +3211,7 @@
         "Salıncak",
         "Miran",
         "Konağın Kızı",
-        "Ailesinden"
+        "Aile"
       ]
     },
     {
@@ -3476,7 +3500,7 @@
         "Emniyet",
         "Müdür",
         "Ekip",
-        "Ekibine"
+        "Arka Sokaklar"
       ]
     },
     {
@@ -4225,7 +4249,7 @@
         "Sır Katibi",
         "Sadakat",
         "Hünkarım",
-        "Padişahın"
+        "Padişah"
       ]
     },
     {
@@ -4360,7 +4384,7 @@
         "Suat",
         "Metin Tekin",
         "Zeliş",
-        "Ekibin"
+        "Ekip"
       ]
     },
     {
@@ -5493,7 +5517,7 @@
         "Gelinlerine karşı serttir.",
         "Kazara vurulup tekerlekli sandalyeye mahkûm kaldı.",
         "İdris'in eşi, Yamaç'ın annesidir.",
-        "İdris bu unutulmaz kadın karakter eşi; Yamaç, Cumali, Selim ve Kahraman'ın sözü kanun sayılan annesidir."
+        "Yamaç, Cumali, Selim ve Kahraman'ın, sözü kanun sayılan annesidir."
       ],
       "check": "Kaynak: tr.wikipedia Çukur karakterleri listesi",
       "taboo": [
@@ -5501,7 +5525,7 @@
         "Anne",
         "İdris",
         "Mahalle",
-        "Mahallenin"
+        "Çukur"
       ]
     },
     {
@@ -5690,7 +5714,7 @@
         "Balta",
         "Ertuğrul",
         "Aykız",
-        "Savaşta"
+        "Savaş"
       ]
     },
     {
@@ -6122,7 +6146,7 @@
         "Naibe",
         "Ahmed",
         "Murad",
-        "Asıl"
+        "Harem"
       ]
     },
     {
@@ -6168,7 +6192,7 @@
         "Sonradan baş rakibi olacak kızı saraya kendisi getirtti.",
         "Gücünü genç bir hasekiye kaptırdı.",
         "Kösem'in ilk sezondaki büyük rakibidir.",
-        "bu unutulmaz kadın karakter Ahmed'in büyükannesidir."
+        "I. Ahmed'in büyükannesidir."
       ],
       "check": "Kaynak: tr.wikipedia Muhteşem Yüzyıl: Kösem + tarihsel bilgi",
       "taboo": [
@@ -6222,7 +6246,7 @@
         "Sonunda haremdeki en büyük rakibini yendi.",
         "Tam adı Hatice ile başlar.",
         "Kayınvalidesini haremde boğdurttu.",
-        "IV. Mehmed'in annesi; rakibi Kösem bu unutulmaz kadın karakter."
+        "IV. Mehmed'in annesidir; en büyük rakibi Kösem'di."
       ],
       "check": "Kaynak: tr.wikipedia Muhteşem Yüzyıl: Kösem + tarihsel bilgi",
       "taboo": [
@@ -6257,7 +6281,7 @@
         "Samur",
         "Havuz",
         "Padişah",
-        "Şehzadeliğinde"
+        "Şehzade"
       ]
     },
     {
@@ -6311,7 +6335,7 @@
         "Ne Diyisun",
         "Mustafa",
         "Yenge",
-        "Kaçan"
+        "Sen Anlat Karadeniz"
       ]
     },
     {
@@ -6338,7 +6362,7 @@
         "Süleyman",
         "Harem",
         "Hürrem",
-        "Haremin"
+        "Muhteşem Yüzyıl"
       ]
     },
     {
@@ -6419,7 +6443,7 @@
         "Nurbanu",
         "Taht",
         "Şarap",
-        "Kardeşleri"
+        "Kardeş"
       ]
     },
     {
@@ -6554,7 +6578,7 @@
         "Meltem",
         "Patron",
         "Şirket",
-        "Torunlarına"
+        "Torun"
       ]
     },
     {
@@ -6986,7 +7010,7 @@
         "Ayten",
         "Kabadayı",
         "Mahir",
-        "Gazinonun"
+        "Gazino"
       ]
     },
     {
@@ -7418,7 +7442,7 @@
         "İbrahim",
         "Bebek",
         "Harem",
-        "Haremde"
+        "Muhteşem Yüzyıl"
       ]
     },
     {
@@ -7607,7 +7631,7 @@
         "Sıla",
         "Mardin",
         "Aşiret",
-        "Aşiretin"
+        "Berdel"
       ]
     },
     {
@@ -8174,7 +8198,7 @@
         "Kaçakçı",
         "Polat",
         "Helikopter",
-        "Kardeşini"
+        "Kardeş"
       ]
     },
     {
@@ -8274,7 +8298,7 @@
         "Kızını istemediği bir adamla zorla evlendirdi.",
         "Gelininin ailesini başlarına gelen her kötülüğün sorumlusu sayar.",
         "Mustafa, Nursema ve Fatih'in annesidir.",
-        "Fatih, Mustafa ve Nursema'nın annesi; bu unutulmaz kadın karakter ailesinin gelenekçi ve köşkün iplerini elinde tutan otoriter hanımıdır."
+        "Fatih, Mustafa ve Nursema'nın annesi; köşkün iplerini elinde tutan gelenekçi ve otoriter hanımdır."
       ],
       "check": "Kaynak: tr.wikipedia Kızılcık Şerbeti karakterleri listesi",
       "taboo": [
@@ -10532,10 +10556,10 @@
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Avukat",
-        "Tilmen",
         "Sahte Diploma",
         "Engin",
-        "Laçin"
+        "Laçin",
+        "Yargı"
       ]
     },
     {
@@ -10587,9 +10611,9 @@
       "taboo": [
         "Bongomya",
         "Hükümdar",
-        "Thenio",
         "Sion",
-        "Suikast"
+        "Suikast",
+        "Prens"
       ]
     },
     {
@@ -10667,10 +10691,10 @@
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Hüsnü",
-        "Çoban",
         "Tekin",
         "Zeliş",
-        "Ev Hanımı"
+        "Ev Hanımı",
+        "Arka Sokaklar"
       ]
     },
     {
@@ -10721,7 +10745,7 @@
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor",
       "taboo": [
         "Tataroğlu",
-        "İhtiyarlar",
+        "İhtiyar",
         "Holding",
         "Koruma",
         "Polat"
@@ -11462,7 +11486,7 @@
         "Binnur Kaya",
         "Acıma",
         "Replik",
-        "Konuştuğu"
+        "Konuşma"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -11570,7 +11594,7 @@
         "Zeynep",
         "Kırmızı Ceket",
         "Okul",
-        "Sahibinin"
+        "Sahip"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -11713,7 +11737,7 @@
         "Metin",
         "Suat",
         "Tiyatro",
-        "Konservatuvarda"
+        "Konservatuvar"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -11740,7 +11764,7 @@
         "Kral",
         "Prens",
         "Saray",
-        "Hükümdarının"
+        "Hükümdar"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -12498,7 +12522,7 @@
         "Damat",
         "Kudret",
         "Uyanık",
-        "Giriştiği"
+        "En Son Babalar Duyar"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -12748,7 +12772,7 @@
         "İt Oğlu İt",
         "Uyuşturucu",
         "Zehir",
-        "İşinde"
+        "İş"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -13576,7 +13600,7 @@
         "Balıkçı",
         "Zeynep",
         "Karadeniz",
-        "Dışı"
+        "Aşk Yeniden"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -13727,7 +13751,7 @@
         "Kuddusi",
         "Anne",
         "Mürsel",
-        "Ailenin"
+        "Aile"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -13808,7 +13832,7 @@
         "Deniz",
         "Antakya",
         "Mimar",
-        "Ailesinin"
+        "Aile"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -13922,7 +13946,7 @@
         "Metin",
         "Feyyza",
         "Terlik",
-        "Kendini"
+        "Kardeş Payı"
       ],
       "check": "Yeniden yazıldı 2026-11-22 (Claude), kontrol bekliyor"
     },
@@ -14082,7 +14106,7 @@
         "Ezberci eğitime ve haksızlığa karşı dimdik duran idealist bir eğitimciydi.",
         "Tarih öğretmenliği yaptığı lisede disiplini ve şefkatiyle herkesin saygısını kazandı.",
         "Kardeşi Kerem'i koruyup kollarken tüm sınıfın manevi annesi oldu.",
-        "'Hoca camide!' sözüyle hafızalara kazınan 'bu unutulmaz kadın karakter Hoca' lakaplı efsane öğretmen."
+        "'Hoca camide!' sözüyle hafızalara kazınan efsane öğretmendir."
       ],
       "attrs": {
         "kadin": true,
@@ -14143,7 +14167,7 @@
         "Zengin ve gösterişli ailesine rağmen mütevazı ve iyi kalpliydi.",
         "Ortega Sedat ile inişli çıkışlı bir aşk yaşadı.",
         "Sınıftaki arkadaşları ona oyuncak bebeğe benzediği için bu lakabı takmıştı.",
-        "Rıdvan Kanat Lisesi'nin 'bu unutulmaz kadın karakter."
+        "Rıdvan Kanat Lisesi'nin popüler sarışın öğrencisidir."
       ],
       "attrs": {
         "kadin": true,
@@ -14197,7 +14221,7 @@
         "Haksızlığa uğrayan kız arkadaşlarını korumak için yumruğunu konuşturmaktan çekinmezdi.",
         "Sert kabuğunun altında duygusal ve romantik bir kalp taşırdı.",
         "Gücü ve yıkılmazlığı sebebiyle inşaat malzemesiyle anılan bir lakap almıştı.",
-        "Rıdvan Kanat Lisesi'nin 'bu unutulmaz kadın karakter lakaplı korkusuz kızı."
+        "Rıdvan Kanat Lisesi'nin korkusuz kızıdır."
       ],
       "attrs": {
         "kadin": true,
@@ -14224,7 +14248,7 @@
         "Sınıfın en havalı ve dedikoduyu en yakından takip eden kızlarındandı.",
         "Sürekli tırnaklarını düzeltmesi sebebiyle sınıfta özel bir lakap kazandı.",
         "Mert ve dürüst arkadaşlıklarıyla sınıfın neşesiydi.",
-        "Her teneffüste tırnak bu unutulmaz kadın karakter 'bu unutulmaz kadın karakter."
+        "Her teneffüste tırnaklarıyla uğraşan sınıf arkadaşıdır."
       ],
       "attrs": {
         "kadin": true,
@@ -14239,7 +14263,7 @@
         "Bakım",
         "Gökçe Bahadır",
         "Lise",
-        "Derslerde"
+        "Ders"
       ]
     },
     {
@@ -14266,7 +14290,7 @@
         "Arif",
         "Öğrenci",
         "Lise",
-        "Babaannesiyle"
+        "Babaanne"
       ]
     },
     {
@@ -15212,7 +15236,7 @@
         "Kapı",
         "Telaş",
         "Komşu",
-        "Apartmandaki"
+        "Apartman"
       ]
     },
     {
@@ -15401,7 +15425,7 @@
         "Elindeki pamuk ve iğne çantasıyla mahalle sakinlerinin korkulu rüyasıydı.",
         "Aynı zamanda mahallenin en taze dedikodularını ilk öğrenenlerdendi.",
         "Sert mizacına rağmen mahallelinin şifa kaynağıydı.",
-        "Mahallenin meşhur 'bu unutulmaz kadın karakter hemşiresi."
+        "Mahallenin meşhur hemşiresidir."
       ],
       "attrs": {
         "kadin": true,
@@ -15470,7 +15494,7 @@
         "Halil İbrahim",
         "Aşk",
         "Aile",
-        "Güçlü"
+        "Hudutsuz Sevda"
       ]
     },
     {
@@ -15497,7 +15521,7 @@
         "Zeynep",
         "Abi",
         "Halil İbrahim",
-        "Güçlü"
+        "Hudutsuz Sevda"
       ]
     },
     {
@@ -15551,7 +15575,7 @@
         "Konak",
         "Rızvan",
         "Hanımağa",
-        "Konağın"
+        "Hudutsuz Sevda"
       ]
     },
     {
@@ -15605,7 +15629,7 @@
         "Sokak",
         "Soysalan",
         "Rüya",
-        "Yaşta"
+        "Yabani"
       ]
     },
     {
@@ -15632,7 +15656,7 @@
         "Asi",
         "Yaman",
         "Kardeş",
-        "Özel"
+        "Yabani"
       ]
     },
     {
@@ -15700,7 +15724,7 @@
         "Kötü",
         "Hastane",
         "Neslihan",
-        "Özel"
+        "Yabani"
       ]
     },
     {
@@ -16568,7 +16592,7 @@
         "Memoli",
         "Polis",
         "Komiser",
-        "Biraz"
+        "Yılan Hikayesi"
       ]
     },
     {
@@ -16906,7 +16930,7 @@
         "Absürt",
         "Kireçburnu",
         "Mecnun",
-        "Asıl"
+        "Leyla ile Mecnun"
       ]
     },
     {
@@ -17244,7 +17268,7 @@
         "Tapınakçılar",
         "Ajan",
         "Pusu",
-        "Kahramanın"
+        "Kahraman"
       ]
     },
     {
@@ -17609,7 +17633,7 @@
         "Azer",
         "Selim",
         "Amca",
-        "Ailesinin"
+        "Aile"
       ]
     },
     {
@@ -17663,7 +17687,7 @@
         "Cumali",
         "Uluç",
         "Silah",
-        "Mahallenin"
+        "Mahalle"
       ]
     },
     {
@@ -17805,7 +17829,7 @@
         "Komşu",
         "Poyraz",
         "Emekli",
-        "Askerdir"
+        "Asker"
       ]
     },
     {
@@ -18638,7 +18662,7 @@
         "Ömer",
         "Çimen",
         "Lise",
-        "Resm"
+        "Kızılcık Şerbeti"
       ]
     },
     {
@@ -18888,7 +18912,7 @@
         "Kemal Sunal",
         "Güdük",
         "Mektup",
-        "Sınıfın",
+        "Sınıf",
         "Sevilen"
       ]
     },
@@ -18915,8 +18939,8 @@
         "Halit Akçatepe",
         "Mektup",
         "Kısa",
-        "Sınıfın",
-        "Ufak"
+        "Sınıf",
+        "Hababam Sınıfı"
       ]
     },
     {
@@ -18942,7 +18966,7 @@
         "Tarık Akan",
         "Bebek",
         "Çapkın",
-        "Sınıfın",
+        "Sınıf",
         "Yakışıklı"
       ]
     },
@@ -18969,8 +18993,8 @@
         "Münir Özkul",
         "Müdür",
         "Tarih",
-        "Özel",
-        "Çamlıca"
+        "Çamlıca",
+        "Hababam Sınıfı"
       ]
     },
     {
@@ -19065,7 +19089,7 @@
         "Yeşil Vadi",
         "Vali",
         "Kahire",
-        "Sarayı"
+        "Saray"
       ]
     },
     {
@@ -19092,7 +19116,7 @@
         "Seferoğlu",
         "Yeşil Vadi",
         "Rakip",
-        "Aileyle"
+        "Aile"
       ]
     },
     {
@@ -19153,7 +19177,7 @@
         "Atma",
         "Aslan",
         "Çakı",
-        "Sokakta"
+        "Sokak"
       ]
     },
     {
@@ -19180,7 +19204,7 @@
         "Turşu",
         "Sirke",
         "Saadet",
-        "Eşiyle"
+        "Eş"
       ]
     },
     {
@@ -19234,7 +19258,7 @@
         "Çöpçü",
         "Hacer",
         "Zabıta",
-        "Mahallenin"
+        "Mahalle"
       ]
     },
     {
@@ -19260,8 +19284,8 @@
         "Şener Şen",
         "Rüşvet",
         "Hacer",
-        "Yetkisini",
-        "Zorlayarak"
+        "Yetki",
+        "Çöpçüler Kralı"
       ]
     },
     {
@@ -19315,7 +19339,7 @@
         "Başlık Parası",
         "Maho Ağa",
         "Gülo",
-        "Askerden"
+        "Asker"
       ]
     },
     {
@@ -19341,7 +19365,7 @@
         "Şener Şen",
         "Ağam",
         "Hela",
-        "Köyün",
+        "Köy",
         "Hakimi"
       ]
     },
@@ -19369,7 +19393,7 @@
         "Gülo",
         "Başlık",
         "Maho",
-        "Köyün"
+        "Köy"
       ]
     },
     {
@@ -19396,7 +19420,7 @@
         "Minibüs",
         "Şakir",
         "Muavin",
-        "Şoförünün"
+        "Şoför"
       ]
     },
     {
@@ -19477,7 +19501,7 @@
         "Emek",
         "Sevgi",
         "Yazma",
-        "Sevdiği"
+        "Selvi Boylum Al Yazmalım"
       ]
     },
     {
@@ -19504,7 +19528,7 @@
         "Emek",
         "Samet",
         "Baba",
-        "Gününde"
+        "Gün"
       ]
     },
     {
@@ -19557,8 +19581,8 @@
         "Cem Yılmaz",
         "Ceku",
         "Kral",
-        "Gezegenin",
-        "Kötü"
+        "Gezegen",
+        "G.O.R.A."
       ]
     },
     {
@@ -19585,7 +19609,7 @@
         "Arif",
         "GORA",
         "Uzay",
-        "Hapishanesinde"
+        "Hapishane"
       ]
     },
     {
@@ -19612,7 +19636,7 @@
         "Rasta",
         "Kaçış",
         "Uzay",
-        "Hapishanesindeki"
+        "Hapishane"
       ]
     },
     {
@@ -19638,7 +19662,7 @@
         "Özkan Uğur",
         "Kör",
         "Bilge",
-        "Kahramana",
+        "Kahraman",
         "Uzay"
       ]
     },
@@ -19665,8 +19689,8 @@
         "Özge Özberk",
         "Logar",
         "GORA",
-        "Uzak",
-        "Gezegenin"
+        "Gezegen",
+        "G.O.R.A."
       ]
     },
     {
@@ -19677,7 +19701,7 @@
         "Seksenlerde her türde film çeken abartılı bir yapımcı ve yönetmendir.",
         "Konuşma tarzı ve komik diyaloglarıyla akılda kalır.",
         "Kendi adını taşıyan bir internet dizisinin başkahramanı olur.",
-        "Adı Sean Connery'den uyarlanmıştır; gerçek adı Cemil Can Taraklı'dır.",
+        "Seksenlerin Yeşilçam yapımcılarını tiye alan bir tiplemedir.",
         "Cem Yılmaz canlandırdı; ilk kez bir uzay komedisinde göründü."
       ],
       "attrs": {
@@ -19692,8 +19716,8 @@
         "Cem Yılmaz",
         "Yapımcı",
         "Bıyık",
-        "Seksenlerde",
-        "Türde"
+        "Seksenler",
+        "G.O.R.A."
       ]
     },
     {
@@ -19720,7 +19744,7 @@
         "Villa",
         "Kumar",
         "Sabri",
-        "Arkadaşlarıyla"
+        "Arkadaş"
       ]
     },
     {
@@ -19808,7 +19832,7 @@
         "At",
         "Kolpaçino",
         "Yarış",
-        "Ekibin"
+        "Ekip"
       ]
     },
     {
@@ -19834,8 +19858,8 @@
         "Yılmaz Erdoğan",
         "Akü",
         "Vizontele",
-        "Herkesin",
-        "Kasabanın"
+        "Kasaba",
+        "Televizyon"
       ]
     },
     {
@@ -19862,7 +19886,7 @@
         "Başkan",
         "Belediye",
         "Vizontele",
-        "Kasabanın"
+        "Kasaba"
       ]
     },
     {
@@ -19895,8 +19919,8 @@
         "Yılmaz Erdoğan",
         "Organize",
         "Süpermen",
-        "Kendine",
-        "Etik"
+        "Organize İşler",
+        "Dolandırıcı"
       ]
     },
     {
@@ -19922,7 +19946,7 @@
         "Tolga Çevik",
         "Asım",
         "Kostüm",
-        "Barlarda",
+        "Bar",
         "Süper"
       ]
     },
@@ -20018,8 +20042,8 @@
         "Şener Şen",
         "Keje",
         "Cumali",
-        "Otuz",
-        "Hapis"
+        "Hapis",
+        "Baraj"
       ]
     },
     {
@@ -20073,7 +20097,7 @@
         "Eşkıya",
         "Baran",
         "Konuşmayan",
-        "Otuz"
+        "Sessizlik"
       ]
     },
     {
@@ -20100,7 +20124,7 @@
         "Deniz",
         "Hüseyin",
         "Gazeteci",
-        "Ailesinin"
+        "Aile"
       ]
     },
     {
@@ -20127,7 +20151,7 @@
         "Oda",
         "Sadık",
         "Çiftlik",
-        "Çiftliğin"
+        "Babam ve Oğlum"
       ]
     },
     {
@@ -20154,7 +20178,7 @@
         "Sadık",
         "Dede",
         "Çocuk",
-        "Annesini"
+        "Anne"
       ]
     },
     {
@@ -20181,7 +20205,7 @@
         "Pardon",
         "Polis",
         "Hapis",
-        "Askerden"
+        "Asker"
       ]
     },
     {
@@ -20208,7 +20232,7 @@
         "Pardon",
         "İbrahim",
         "Büfe",
-        "Arkadaşını"
+        "Arkadaş"
       ]
     },
     {
@@ -20261,8 +20285,8 @@
         "Ahmet Kural",
         "Düğün Dernek",
         "Sivas",
-        "Köyünde",
-        "Dağıtan"
+        "Köy",
+        "Tüp"
       ]
     },
     {
@@ -20315,8 +20339,8 @@
         "Şafak Sezer",
         "Kutsal Damacana",
         "Şeytan",
-        "Eskiden",
-        "Gemilerde"
+        "Gemi",
+        "Kilise"
       ]
     },
     {
@@ -20343,7 +20367,7 @@
         "Papaz",
         "Zangoç",
         "Damacana",
-        "Arkadaşının"
+        "Arkadaş"
       ]
     },
     {
@@ -20370,7 +20394,7 @@
         "Ayla",
         "Kore",
         "Astsubay",
-        "Savaşı"
+        "Savaş"
       ]
     },
     {
@@ -20397,7 +20421,7 @@
         "Yetim",
         "Süleyman",
         "Kim",
-        "Savaşı"
+        "Savaş"
       ]
     },
     {
@@ -20424,7 +20448,7 @@
         "Karakol",
         "Doktor",
         "Komando",
-        "Tugayında"
+        "Tugay"
       ]
     },
     {
@@ -20478,7 +20502,7 @@
         "Dağ",
         "Oğuz",
         "Nişancı",
-        "Tavırları"
+        "Asker"
       ]
     },
     {
@@ -20505,7 +20529,7 @@
         "Dağ",
         "Fırtına",
         "Genci",
-        "Özel"
+        "Komutan"
       ]
     },
     {
@@ -20531,8 +20555,8 @@
         "Engin Günaydın",
         "Aile Arasında",
         "Solmaz",
-        "Eşinden",
-        "Ayrılmış"
+        "Eş",
+        "Sahte Koca"
       ]
     },
     {
@@ -20559,7 +20583,7 @@
         "Aile Arasında",
         "Adana",
         "Fikret",
-        "Kızının"
+        "Kız"
       ]
     },
     {
@@ -20585,8 +20609,8 @@
         "Şahan Gökbakar",
         "Güngören",
         "Böhöhöyt",
-        "Sekiz",
-        "Filmlik"
+        "Skeç",
+        "Sinema"
       ]
     },
     {
@@ -20620,7 +20644,7 @@
         "Klarnet",
         "Geyikli",
         "Çanakkale",
-        "Köyünde"
+        "Köy"
       ]
     },
     {
@@ -20674,7 +20698,7 @@
         "Masumiyet",
         "Uğur",
         "Zeki Demirkubuz",
-        "Kadına"
+        "Kadın"
       ]
     },
     {
@@ -20701,7 +20725,7 @@
         "Masumiyet",
         "Kader",
         "Bekir",
-        "Güçlü"
+        "Kadın"
       ]
     },
     {
@@ -20769,7 +20793,7 @@
         "Kolera",
         "Salih",
         "Ağır Roman",
-        "Mahallede"
+        "Mahalle"
       ]
     },
     {
@@ -20796,7 +20820,7 @@
         "Kolera",
         "Çakı",
         "Salih",
-        "Mahallenin"
+        "Mahalle"
       ]
     },
     {
@@ -20823,7 +20847,7 @@
         "Kurt",
         "Atıl",
         "Hun",
-        "Bozkırlarda"
+        "Bozkır"
       ]
     },
     {
@@ -20850,7 +20874,7 @@
         "Bizans",
         "Malatya",
         "Kılıç",
-        "Babasının"
+        "Baba"
       ]
     },
     {
@@ -20876,8 +20900,8 @@
         "Kemal Sunal",
         "Gaddar Kerim",
         "Korkak",
-        "Patronunun",
-        "Sömürdüğü"
+        "Patron",
+        "Korkusuz Korkak"
       ]
     },
     {
@@ -20930,8 +20954,8 @@
         "Kemal Sunal",
         "Miras",
         "Gardırop Fuat",
-        "Amcasından",
-        "Kalan"
+        "Amca",
+        "Dükkân"
       ]
     },
     {
@@ -20957,7 +20981,7 @@
         "Şakir",
         "Kabadayı",
         "Ünal Gürel",
-        "Karısının",
+        "Eş",
         "Sevda"
       ]
     },
@@ -20984,8 +21008,8 @@
         "Kemal Sunal",
         "Kabadayı",
         "Malik",
-        "Mahallede",
-        "Çıkan"
+        "Mahalle",
+        "Ün"
       ]
     },
     {
@@ -21039,7 +21063,7 @@
         "Altın",
         "Köyden İndim",
         "Kardeş",
-        "Tarlasında"
+        "Tarla"
       ]
     },
     {
@@ -21093,7 +21117,7 @@
         "Altın",
         "Ankara",
         "Kuyumculuk",
-        "Hemşehrilerini"
+        "Hemşehri"
       ]
     },
     {
@@ -21147,7 +21171,7 @@
         "Davaro",
         "Mezar",
         "Memo",
-        "Hapisten"
+        "Hapis"
       ]
     },
     {
@@ -21201,7 +21225,7 @@
         "Yahşi Batı",
         "Aziz",
         "Amerika",
-        "Değerli"
+        "Hediye"
       ]
     },
     {
@@ -21228,7 +21252,7 @@
         "Hokkabaz",
         "Sihirbaz",
         "Maradona",
-        "Kendini"
+        "Turne"
       ]
     },
     {
@@ -21255,7 +21279,7 @@
         "Sait",
         "Hokkabaz",
         "İskender",
-        "İllüzyonistin"
+        "İllüzyonist"
       ]
     },
     {
@@ -21282,7 +21306,7 @@
         "Hükümet Kadın",
         "Midyat",
         "Başkan",
-        "Okuma"
+        "Belediye"
       ]
     },
     {
@@ -21390,7 +21414,7 @@
         "Oyun",
         "Hapishane",
         "Toprak",
-        "Ağasının"
+        "Ağa"
       ]
     },
     {
@@ -21424,7 +21448,7 @@
         "Banker",
         "Maho",
         "Almanya",
-        "Götürülme"
+        "Köylü"
       ]
     },
     {
@@ -21451,7 +21475,7 @@
         "Banker",
         "Bilo",
         "Dolandırıcı",
-        "Köylülere"
+        "Köylü"
       ]
     },
     {
@@ -21478,7 +21502,7 @@
         "Saim Bey",
         "Marangoz",
         "Bizim Aile",
-        "Dört"
+        "Fabrika"
       ]
     },
     {
@@ -21563,7 +21587,7 @@
       "clues": [
         "Beyoğlu'nda pavyon ve gazinolara şarkıcı yerleştiren eski bir müzik yapımcısıdır.",
         "Taşradan gelen genç bir türkücüyü ünlü yapmaya çalışır.",
-        "Sonunda dolandırıcılıktan hapse girer.",
+        "Eski İstanbul'a ve Türk sanat müziğine bağlı, yalnız yaşayan bir adamdır.",
         "Ali Nazik'i türkücü yapmak ister; ev sahibesi Madam Agavni'dir.",
         "Şener Şen canlandırdı; soyadı Kanadıkırık'tır."
       ],
@@ -21614,7 +21638,7 @@
         "Radyo",
         "Kaybedenler",
         "Kadıköy",
-        "Yayınevinin"
+        "Yayınevi"
       ]
     },
     {
@@ -21668,7 +21692,7 @@
         "Kış Uykusu",
         "Kapadokya",
         "Nuri Bilge",
-        "Babasından"
+        "Baba"
       ]
     },
     {
@@ -21694,7 +21718,7 @@
         "Rasim Öztekin",
         "İcat Çıkarma",
         "Seksenler",
-        "Ailenin",
+        "Aile",
         "Otoriter"
       ]
     },
@@ -21721,7 +21745,7 @@
         "Serhat Kılıç",
         "Nazlı",
         "Seksenler",
-        "Mahallede",
+        "Mahalle",
         "Müzik"
       ]
     },
@@ -21749,7 +21773,7 @@
         "Paris",
         "Seksenler",
         "Kaçak",
-        "Mahallenin"
+        "Mahalle"
       ]
     },
     {
@@ -21803,7 +21827,7 @@
         "Samatya",
         "Antep",
         "İkinci Bahar",
-        "İhtiyacı"
+        "Kebap"
       ]
     },
     {
@@ -21830,7 +21854,7 @@
         "Süper Baba",
         "Çengelköy",
         "Bana Bir Masal",
-        "Yaşayan"
+        "Hapis"
       ]
     },
     {
@@ -21863,8 +21887,8 @@
         "Şevket Çoruh",
         "Çakallarla Dans",
         "Hastasıyız",
-        "Arkadaşının",
-        "Çaldığı"
+        "Arkadaş",
+        "Kobay"
       ]
     },
     {
@@ -21924,8 +21948,8 @@
         "İlker Ayrık",
         "Muhasebeci",
         "Fatma",
-        "Şirketin",
-        "Muhasebecisidir"
+        "Şirket",
+        "Patron"
       ]
     },
     {
@@ -21952,7 +21976,7 @@
         "Issız Adam",
         "Ada",
         "Restoran",
-        "Restoranı"
+        "Aşçı"
       ]
     },
     {
@@ -22005,8 +22029,8 @@
         "Kemal Sunal",
         "Altılı",
         "At Yarışı",
-        "Maaşı",
-        "Yetmeyen"
+        "Maaş",
+        "Kupon"
       ]
     },
     {
@@ -22018,7 +22042,7 @@
         "Karakolda bir yanlış anlaşılmayla azılı bir seri katil sanılır.",
         "Herkesin ona saygı gösterdiği dönem yalnızca iki ay sürer.",
         "Mihrimah'ın kocasıdır; Kara Bela ile karıştırılır.",
-        "Kemal Sunal canlandırdı; soyadı Yavaş'tır."
+        "Kemal Sunal canlandırdı; karısını Nevra Serezli oynadı."
       ],
       "attrs": {
         "kadin": false,
@@ -22033,7 +22057,7 @@
         "Kılıbık",
         "Mihrimah",
         "Temizlik",
-        "Karısının"
+        "Eş"
       ]
     },
     {
@@ -22067,7 +22091,7 @@
         "Coşkun",
         "İçerde",
         "Mafya",
-        "Liderinin"
+        "Lider"
       ]
     },
     {
@@ -22093,8 +22117,8 @@
         "Çetin Tekindor",
         "İçerde",
         "Yeğenim",
-        "Herkesin",
-        "Sıradan"
+        "Mafya",
+        "Ajan"
       ]
     },
     {
@@ -22121,7 +22145,7 @@
         "Albayım",
         "Ayşegül",
         "Organize",
-        "Suçlarla"
+        "Suç"
       ]
     },
     {
@@ -22182,7 +22206,7 @@
         "Derin Devlet",
         "Kurtlar Vadisi",
         "Devlet",
-        "İstihbaratının"
+        "İstihbarat"
       ]
     },
     {
@@ -22209,7 +22233,7 @@
         "Polat",
         "Kurtlar Vadisi",
         "İstanbul",
-        "Semtiyle"
+        "Semt"
       ]
     },
     {
@@ -22243,7 +22267,7 @@
         "İncir Reçeli",
         "İsyan",
         "Duygu",
-        "Talk"
+        "Senaryo"
       ]
     },
     {
@@ -22270,7 +22294,7 @@
         "İncir Reçeli",
         "Metin",
         "Hastalık",
-        "Gece"
+        "Not"
       ]
     },
     {
@@ -22297,7 +22321,7 @@
         "Aşk Tesadüfleri",
         "Deniz",
         "Fotoğrafçı",
-        "Çocukluğu"
+        "Çocukluk"
       ]
     },
     {
@@ -22324,7 +22348,7 @@
         "Özgür",
         "Aşk Tesadüfleri",
         "Tiyatro",
-        "Yesi"
+        "Aşk Tesadüfleri Sever"
       ]
     },
     {
@@ -22364,7 +22388,7 @@
         "Sahte Kabadayı",
         "Dikiş Tutan Sabri",
         "Pişmaniye",
-        "Babasının",
+        "Baba",
         "Mafya"
       ]
     },
@@ -22399,7 +22423,7 @@
         "Duru",
         "Fi",
         "Psikiyatrist",
-        "Ülkenin"
+        "Ülke"
       ]
     },
     {
@@ -22426,7 +22450,7 @@
         "Can Manay",
         "Fi",
         "Balerin",
-        "Sahnede"
+        "Sahne"
       ]
     },
     {
@@ -22453,7 +22477,7 @@
         "Kulüp",
         "Raşel",
         "Çelebi",
-        "Yedi"
+        "Gece Kulübü"
       ]
     },
     {
@@ -22479,8 +22503,8 @@
         "Salih Bademci",
         "Kulüp",
         "Assolist",
-        "Gece",
-        "Kulübünün"
+        "Şarkı",
+        "Hapis"
       ]
     },
     {
@@ -22506,8 +22530,8 @@
         "Fırat Tanış",
         "Matilda",
         "Müdür",
-        "Dönemin",
-        "Gece"
+        "Dönem",
+        "Gece Kulübü"
       ]
     },
     {
@@ -22560,8 +22584,8 @@
         "Selahattin Paşalı",
         "Ticaret",
         "Fındık",
-        "Okulda",
-        "Başı"
+        "Okul",
+        "Lise"
       ]
     },
     {
@@ -22649,7 +22673,7 @@
         "Kurtlar Vadisi",
         "Gladio",
         "Polat",
-        "Ordudan"
+        "Ordu"
       ]
     },
     {
@@ -22723,8 +22747,8 @@
         "Hababam",
         "Tulum Hayri",
         "Öğrenci",
-        "Yapılı",
-        "Kaba"
+        "Kaba",
+        "Hababam Sınıfı"
       ]
     },
     {
@@ -22777,8 +22801,8 @@
         "Hababam",
         "Şaban",
         "Teftiş",
-        "Okulları",
-        "Denetleyen"
+        "Okul",
+        "Hababam Sınıfı"
       ]
     },
     {
@@ -22819,7 +22843,7 @@
         "Propaganda",
         "Sınır",
         "Dikenli Tel",
-        "Kasabasına"
+        "Kasaba"
       ]
     },
     {
@@ -22846,7 +22870,7 @@
         "Propaganda",
         "Mehdi",
         "Tel",
-        "Kasabayı"
+        "Kasaba"
       ]
     },
     {
@@ -22873,7 +22897,7 @@
         "Zeliha",
         "7 Numara",
         "Ahşap Konak",
-        "Öğrencilere"
+        "Öğrenci"
       ]
     },
     {
@@ -22900,7 +22924,7 @@
         "Vahit",
         "7 Numara",
         "Yenge",
-        "Aşırı"
+        "Evham"
       ]
     },
     {
@@ -22927,7 +22951,7 @@
         "7 Numara",
         "Matematik",
         "Recep",
-        "Okuyan"
+        "Soğan"
       ]
     },
     {
@@ -22954,7 +22978,7 @@
         "Haydar",
         "7 Numara",
         "Obur",
-        "Okuduğu"
+        "Cimri"
       ]
     },
     {
@@ -22980,7 +23004,7 @@
         "7 Numara",
         "Kızlar",
         "Tıp",
-        "Evin",
+        "Ev",
         "Mantıklı"
       ]
     },
@@ -23008,7 +23032,7 @@
         "Duygusal",
         "Ağlayan",
         "Korkak",
-        "Kolay"
+        "Öğrenci"
       ]
     },
     {
@@ -23034,8 +23058,8 @@
         "7 Numara",
         "Süslü",
         "Kız",
-        "Bakımına",
-        "Önem"
+        "Bakım",
+        "Mühendis"
       ]
     },
     {
@@ -23062,7 +23086,7 @@
         "Vahit Emmi",
         "7 Numara",
         "Köy",
-        "Kızın"
+        "Kız"
       ]
     },
     {
@@ -23170,7 +23194,7 @@
         "Aliye",
         "Adahan",
         "Koca",
-        "Karısını"
+        "Eş"
       ]
     },
     {
@@ -23204,7 +23228,7 @@
         "Ali Kemal",
         "Karadeniz",
         "Tekne",
-        "Gemide"
+        "Gemi"
       ]
     },
     {
@@ -23285,7 +23309,7 @@
         "Hırsız Polis",
         "Çınar",
         "Oto Hırsızı",
-        "Çocukluğundan"
+        "Çocukluk"
       ]
     },
     {
@@ -23447,7 +23471,7 @@
         "Metin Ali Feyyaz",
         "Kardeş Payı",
         "Emekli",
-        "Mühendistir"
+        "Mühendis"
       ]
     },
     {
@@ -23528,7 +23552,7 @@
         "Zeynep",
         "Aşk Yeniden",
         "Zengin",
-        "Ailenin"
+        "Aile"
       ]
     },
     {
@@ -23555,7 +23579,7 @@
         "Fatih",
         "Şevket Kaptan",
         "Aşk Yeniden",
-        "Başlı"
+        "Uçak"
       ]
     },
     {
@@ -23589,7 +23613,7 @@
         "Dunkof",
         "Bizimkiler",
         "Almanya",
-        "Kesin"
+        "Tesisatçı"
       ]
     },
     {
@@ -23643,7 +23667,7 @@
         "Şükrü",
         "Oğul",
         "Dizi",
-        "Başladığında"
+        "Anlatıcı"
       ]
     },
     {
@@ -23670,7 +23694,7 @@
         "Gülden",
         "Fehmi",
         "Seksenler",
-        "Olayları"
+        "Olay"
       ]
     },
     {
@@ -23724,7 +23748,7 @@
         "Seksenler",
         "Pastane",
         "Trakyalı",
-        "Esnaftır"
+        "Esnaf"
       ]
     },
     {
@@ -23751,7 +23775,7 @@
         "Pöf",
         "Almancı",
         "Almanya",
-        "Türkçesi"
+        "Dövizli Askerlik"
       ]
     },
     {
@@ -23777,7 +23801,7 @@
         "Yasemin Çonka",
         "Ergun Plak",
         "Fehmi",
-        "Ailenin",
+        "Aile",
         "Ortanca"
       ]
     },
@@ -23805,7 +23829,7 @@
         "Cevahir",
         "Koyu Bilal",
         "Geniş Aile",
-        "Mahallenin"
+        "Mahalle"
       ]
     },
     {
@@ -23832,7 +23856,7 @@
         "Gümrük",
         "Ahmet",
         "Oyuncu",
-        "Olmak"
+        "Belgesel"
       ]
     },
     {
@@ -23866,7 +23890,7 @@
         "Kuzey",
         "Ferhat",
         "Can Dostu",
-        "Kahramanın"
+        "Kahraman"
       ]
     },
     {
@@ -23920,7 +23944,7 @@
         "Nursema",
         "Kızılcık Şerbeti",
         "Müzisyen",
-        "Geçim"
+        "Çeşme"
       ]
     },
     {
@@ -23954,7 +23978,7 @@
         "Kral",
         "Ceku",
         "GORA",
-        "Uzak"
+        "G.O.R.A."
       ]
     },
     {
@@ -23981,7 +24005,7 @@
         "Özgür",
         "Kolpaçino",
         "Kumar",
-        "Ekibi"
+        "Ekip"
       ]
     },
     {
@@ -24021,8 +24045,8 @@
         "Şevket Altuğ",
         "Niyazi",
         "Mafya",
-        "Yarışlarını",
-        "Oynatan"
+        "Yarış",
+        "Kupon"
       ]
     },
     {
@@ -24048,8 +24072,8 @@
         "İlyas",
         "Asya",
         "Cemşit",
-        "Babası",
-        "Onları"
+        "Baba",
+        "Çocuk"
       ]
     },
     {
@@ -24076,7 +24100,7 @@
         "Mektup",
         "Şaban",
         "Öğretmen",
-        "Okula"
+        "Okul"
       ]
     },
     {
@@ -24110,7 +24134,7 @@
         "Felsefe",
         "Öğretmen",
         "Çamlıca",
-        "Okulun"
+        "Okul"
       ]
     },
     {
@@ -24151,7 +24175,7 @@
         "Feyzo",
         "Başlık Parası",
         "Maho",
-        "Köyün"
+        "Köy"
       ]
     },
     {
@@ -24178,7 +24202,7 @@
         "Çöpçüler Kralı",
         "Zabıta",
         "Hacer",
-        "Oğlunun"
+        "Oğul"
       ]
     },
     {
@@ -24204,8 +24228,8 @@
         "Müjde Ar",
         "Daver Bey",
         "Yeşil Vadi",
-        "Ailenin",
-        "Elde"
+        "Aile",
+        "Güzel"
       ]
     },
     {
@@ -24260,7 +24284,7 @@
         "Şakir",
         "Minibüs",
         "Gelin",
-        "Babası"
+        "Baba"
       ]
     },
     {
@@ -24334,7 +24358,7 @@
         "Vural Çelik",
         "Gülden",
         "Ahmet",
-        "Tiyatroya",
+        "Tiyatro",
         "Gönül"
       ]
     },
@@ -24361,8 +24385,8 @@
         "Kemal Kuruçay",
         "Bekçi",
         "Kahveci",
-        "Mahallenin",
-        "Muhtarlığını"
+        "Mahalle",
+        "Muhtarlık"
       ]
     },
     {
@@ -24388,8 +24412,8 @@
         "Seksenler",
         "Çınaraltı",
         "Meczup",
-        "Mahallenin",
-        "Geleceği"
+        "Mahalle",
+        "Kehanet"
       ]
     },
     {
@@ -24463,7 +24487,7 @@
         "Semra Dinçer",
         "Kuzey",
         "Güney",
-        "Zenginliğe",
+        "Zengin",
         "Şatafatlı"
       ]
     },
@@ -24544,19 +24568,19 @@
         "Sadri Alışık",
         "Selam",
         "Şapka",
-        "Kafasındaki",
-        "Yatmış"
+        "Kafa",
+        "Selam Duruşu"
       ]
     },
     {
       "id": "ofsayt-osman",
       "name": "Ofsayt Osman",
-      "seriesId": "turist-omer-serisi",
+      "seriesId": "saka-ile-karisik",
       "clues": [
         "Hayatında bir kez bile gol atamamış, kaderin hep ofsaytına yakalanmış talihsiz bir adamdır.",
         "Mahkemedeki savunmasında sarf ettiği sözler Türk sinemasının en dokunaklı tiradıdır.",
         "'Bu da mı gol değil be hakim bey?' feryadıyla tüm Türkiye'yi ağlatmıştır.",
-        "Sadri Alışık'ın 'Şaka ile Karışık' filminde hayat verdiği melankolik efsanedir.",
+        "Sadri Alışık'ın 1965 yapımı bir filminde hayat verdiği melankolik efsanedir.",
         "Kaybedenlerin ama hep dürüst kalanların simgesidir."
       ],
       "attrs": {
@@ -24571,8 +24595,8 @@
         "Gol",
         "Hakim",
         "Sadri Alışık",
-        "Hayatında",
-        "Atamamış"
+        "Hayat",
+        "Şaka ile Karışık"
       ]
     },
     {
@@ -24653,7 +24677,7 @@
         "Düğün Dernek",
         "Sivas",
         "Barış Yıldız",
-        "Köyde",
+        "Köy",
         "Görev"
       ]
     },
@@ -24735,7 +24759,7 @@
         "Kolpaçino",
         "Serkan Şengül",
         "Özgür",
-        "Ekibin"
+        "Ekip"
       ]
     },
     {
@@ -24823,7 +24847,7 @@
         "Meltem Cumbul",
         "Pavyon",
         "Şarkıcı",
-        "Pavyonda"
+        "Türkü"
       ]
     },
     {
@@ -24857,7 +24881,7 @@
         "Boyacı",
         "Ayakkabı",
         "Cilala",
-        "Sokaklarda"
+        "Sokak"
       ]
     },
     {
@@ -24884,7 +24908,7 @@
         "Mualla Sürer",
         "Kasket",
         "Yeşilçam",
-        "Kasketi"
+        "Kayınpeder"
       ]
     },
     {
@@ -24917,7 +24941,7 @@
     {
       "id": "malkocoglu-ali",
       "name": "Malkoçoğlu",
-      "seriesId": "kara-murat",
+      "seriesId": "malkocoglu-serisi",
       "clues": [
         "Osmanlı ordusunun sınır boylarındaki en cesur ve atılgan serdengeçtisidir.",
         "At üstünde ters takla atar, aynı anda üç oku fırlatıp hedefini vurur.",
@@ -24938,7 +24962,7 @@
         "Akıncı",
         "Ok",
         "Osmanlı",
-        "Ordusunun"
+        "Ordu"
       ]
     },
     {
@@ -24964,7 +24988,7 @@
         "Çeto",
         "Murat Cemcir",
         "Sivas",
-        "Köydeki",
+        "Köy",
         "Kutlama"
       ]
     },
@@ -24992,7 +25016,7 @@
         "Viking",
         "Çinli",
         "Ahtapot",
-        "İmparatorunun"
+        "İmparator"
       ]
     },
     {
